@@ -7,7 +7,7 @@ export function Hero() {
         <p className="eyebrow hero__intro-item hero__intro-item--eyebrow">ANALISTA DE SISTEMAS</p>
         <h1 className="hero__intro-item hero__intro-item--title">Rafaela Sanna</h1>
         <p className="hero__subtitle hero__intro-item hero__intro-item--subtitle">
-         Analista de Sistemas y estudiante avanzada de Licenciatura en Sistemas.
+         Analista de Sistemas y estudiante avanzada de Licenciatura en Sistemas de Información.
         </p>
         <p className="hero__text hero__intro-item hero__intro-item--text">
           Hago webs y sistemas simples para negocios que necesitan algo 
