@@ -1016,6 +1016,7 @@ html.intro-ready .hero__visual.reveal--visible {
   display: inline-flex;
   min-height: 31px;
   align-items: center;
+  gap: 7px;
   border: 1px solid rgba(117, 22, 46, 0.16);
   border-radius: 999px;
   padding: 0.34rem 0.58rem;
@@ -1025,6 +1026,14 @@ html.intro-ready .hero__visual.reveal--visible {
   font-weight: 780;
   line-height: 1;
   transition: transform 160ms ease, border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.skill-chip__icon {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  color: var(--burgundy);
+  object-fit: contain;
 }
 
 .skill-chip:hover {
@@ -1291,7 +1300,7 @@ html.intro-ready .hero__visual.reveal--visible {
 
 .difference__grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
 }
 
@@ -1301,7 +1310,6 @@ html.intro-ready .hero__visual.reveal--visible {
 }
 
 .difference-card--featured {
-  grid-column: span 2;
   background:
     linear-gradient(145deg, rgba(117, 22, 46, 0.08), rgba(252, 250, 246, 0.88)),
     rgba(252, 250, 246, 0.74);

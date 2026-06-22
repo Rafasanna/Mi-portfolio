@@ -2,12 +2,27 @@
 
 import { useState } from "react";
 import {
+  BarChart3,
+  BookOpenText,
+  Bot,
+  Brain,
+  Braces,
   ChevronDown,
   Code2,
   Database,
+  FileCode2,
+  FileText,
+  FormInput,
   GitBranch,
+  Handshake,
+  LayoutPanelTop,
+  Link2,
+  Paintbrush,
   Plug,
   Server,
+  ShoppingCart,
+  Smartphone,
+  TestTube2,
   Workflow
 } from "lucide-react";
 import type { CSSProperties } from "react";
@@ -46,7 +61,7 @@ const skillCategories: SkillCategory[] = [
     title: "Herramientas",
     description:
       "Manejo herramientas de desarrollo, deploy y control de versiones para llevar los proyectos de forma ordenada.",
-    skills: ["Git", "GitHub", "Vercel", "Cloudinary", "Postman", "VS Code"],
+    skills: ["Git", "GitHub", "Vercel", "Cloudinary", "Postman", "Antigravity"],
     icon: GitBranch
   },
   {
@@ -64,6 +79,65 @@ const skillCategories: SkillCategory[] = [
     icon: Workflow
   }
 ];
+
+const brandIcons: Record<string, string> = {
+  React: "react",
+  Vite: "vite",
+  JavaScript: "javascript",
+  HTML: "html5",
+  CSS: "css",
+  "Node.js": "nodedotjs",
+  Express: "express",
+  Supabase: "supabase",
+  MongoDB: "mongodb",
+  Git: "git",
+  GitHub: "github",
+  Vercel: "vercel",
+  Cloudinary: "cloudinary",
+  Postman: "postman",
+  WhatsApp: "whatsapp",
+  "Google Sheets": "googlesheets",
+  "Mercado Pago": "mercadopago"
+};
+
+const skillIcons: Record<string, LucideIcon> = {
+  "Responsive Design": Smartphone,
+  "UI web": LayoutPanelTop,
+  "APIs REST": Braces,
+  "Integración con servicios externos": Link2,
+  "Google Sheets como panel simple de administración": BarChart3,
+  Antigravity: Bot,
+  Formularios: FormInput,
+  "Sistemas de turnos": BookOpenText,
+  "Catálogos digitales": ShoppingCart,
+  "Análisis de requerimientos": Brain,
+  "Diseño de soluciones": Paintbrush,
+  Documentación: FileText,
+  "Lógica de negocio": Workflow,
+  "Testing básico": TestTube2,
+  "Mejora de procesos": Handshake
+};
+
+function SkillChip({ skill }: { skill: string }) {
+  const brand = brandIcons[skill];
+  const Icon = skillIcons[skill] ?? FileCode2;
+
+  return (
+    <span className="skill-chip">
+      {brand ? (
+        <img
+          alt=""
+          aria-hidden="true"
+          className="skill-chip__icon"
+          src={`https://cdn.simpleicons.org/${brand}/75162e`}
+        />
+      ) : (
+        <Icon aria-hidden="true" className="skill-chip__icon" size={15} strokeWidth={2} />
+      )}
+      <span>{skill}</span>
+    </span>
+  );
+}
 
 export function TechnicalProfileSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -106,7 +180,7 @@ export function TechnicalProfileSection() {
               <p>{category.description}</p>
               <div className="skill-card__chips">
                 {category.skills.map((skill) => (
-                  <span className="skill-chip" key={skill}>{skill}</span>
+                  <SkillChip key={skill} skill={skill} />
                 ))}
               </div>
             </article>
@@ -146,7 +220,7 @@ export function TechnicalProfileSection() {
                   <p>{category.description}</p>
                   <div className="skill-card__chips">
                     {category.skills.map((skill) => (
-                      <span className="skill-chip" key={skill}>{skill}</span>
+                      <SkillChip key={skill} skill={skill} />
                     ))}
                   </div>
                 </div>
