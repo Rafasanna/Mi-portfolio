@@ -4,6 +4,7 @@ import { SectionIntro } from "@/components/SectionIntro";
 import { VisualImage } from "@/components/VisualImage";
 import { projects } from "@/data/projects";
 import { ExternalLink } from "lucide-react";
+import type { CSSProperties } from "react";
 
 export function ProjectsSection() {
   return (
@@ -11,7 +12,7 @@ export function ProjectsSection() {
       <SectionIntro
         eyebrow="PROYECTOS"
         title="Proyectos destacados"
-        text="Algunos trabajos donde combiné diseño, desarrollo y lógica de sistemas para resolver necesidades reales."
+        text="Una selección de trabajos donde el diseño, el desarrollo y la lógica de sistemas se combinan para resolver necesidades reales."
       />
 
       <div className="projects__list">
@@ -27,7 +28,14 @@ export function ProjectsSection() {
           );
 
           return (
-            <article className="project-card reveal" key={project.title}>
+            <article
+              className="project-card reveal"
+              key={project.title}
+              style={{
+                "--project-accent": project.accent,
+                "--project-accent-soft": project.accentSoft
+              } as CSSProperties}
+            >
               <div className="project-card__media">
                 {project.liveUrl ? (
                   <a
@@ -45,27 +53,27 @@ export function ProjectsSection() {
                 )}
               </div>
               <div className="project-card__content">
-                <p className="project-type">{project.type}</p>
+                <div className="project-card__meta">
+                  <p className="project-type">{project.type}</p>
+                  <span aria-hidden="true" className="project-card__index">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                </div>
                 <h3>{project.title}</h3>
                 {project.collaboration ? (
                   <p className="project-collaboration">
-                    En colaboración con{" "}
-                    <a href={project.collaboration.url} target="_blank" rel="noopener noreferrer">
-                      {project.collaboration.name}
-                      <ExternalLink aria-hidden="true" size={13} strokeWidth={1.8} />
-                    </a>
+                    Proyecto desarrollado por{" "}
+                    <a href="#lufinha-studio">Lufinha Studio</a>
                   </p>
                 ) : null}
                 <p>{project.description}</p>
 
                 <ProjectDetailsToggle
+                  isCollaborative={Boolean(project.collaboration)}
                   problem={project.problem}
                   solution={project.solution}
                   technologies={project.technologies}
                 />
-
-
-
                 <div className="project-card__actions">
                   {project.liveUrl ? (
                     <Button

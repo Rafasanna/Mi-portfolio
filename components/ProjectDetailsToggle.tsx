@@ -7,9 +7,15 @@ type ProjectDetailsToggleProps = {
   problem: string;
   solution: string;
   technologies?: string[];
+  isCollaborative?: boolean;
 };
 
-export function ProjectDetailsToggle({ problem, solution, technologies = [] }: ProjectDetailsToggleProps) {
+export function ProjectDetailsToggle({
+  problem,
+  solution,
+  technologies = [],
+  isCollaborative = false
+}: ProjectDetailsToggleProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -34,7 +40,7 @@ export function ProjectDetailsToggle({ problem, solution, technologies = [] }: P
           <p>{problem}</p>
         </div>
         <div>
-          <span>Qué hice</span>
+          <span>{isCollaborative ? "Qué hicimos" : "Qué hice"}</span>
           <p>{solution}</p>
         </div>
         {technologies && technologies.length > 0 && (

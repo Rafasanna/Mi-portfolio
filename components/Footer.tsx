@@ -4,6 +4,7 @@ import { AtSign, ExternalLink, Mail } from "lucide-react";
 const links = [
   { label: "Sobre mí", href: "#sobre-mi" },
   { label: "Proyectos", href: "#proyectos" },
+  { label: "Lufinha Studio", href: "#lufinha-studio" },
   { label: "Contacto", href: "#contacto" }
 ];
 

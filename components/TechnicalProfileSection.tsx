@@ -151,7 +151,7 @@ export function TechnicalProfileSection() {
       <div className="technical__header reveal">
         <div>
           <p className="eyebrow">PERFIL TÉCNICO</p>
-          <h2>No solo diseño páginas: pienso cómo tienen que funcionar.</h2>
+          <h2>Mi stack</h2>
         </div>
         <p>
           Combino desarrollo web, herramientas prácticas e integración de procesos para crear soluciones claras, usables y fáciles de sostener.

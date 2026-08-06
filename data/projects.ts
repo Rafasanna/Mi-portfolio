@@ -6,6 +6,8 @@ export type Project = {
   solution: string;
   technologies: string[];
   image: string;
+  accent: string;
+  accentSoft: string;
   liveUrl?: string;
   caseUrl?: string;
   collaboration?: {
@@ -33,6 +35,8 @@ export const projects: Project[] = [
       "WhatsApp"
     ],
     image: "/images/projects/flor-de-postre.png",
+    accent: "#b95678",
+    accentSoft: "rgba(185, 86, 120, 0.15)",
     liveUrl: "https://flordepostre.com.ar/"
   },
   {
@@ -43,7 +47,7 @@ export const projects: Project[] = [
     problem:
       "Crear una tienda online que permita mostrar productos con variantes, gestionar disponibilidad y facilitar compras desde cualquier punto del país.",
     solution:
-      "Participé en el desarrollo de la lógica de productos, variantes, stock, carrito, flujo de compra e integración de pagos con Mercado Pago, cuidando que la experiencia sea clara y responsive.",
+      "Desarrollamos la lógica de productos, variantes, stock, carrito, flujo de compra e integración de pagos con Mercado Pago, cuidando que la experiencia sea clara y responsive.",
     technologies: [
       "React",
       "Supabase",
@@ -55,6 +59,8 @@ export const projects: Project[] = [
       "Administración"
     ],
     image: "/images/projects/xeneize-regaleria.png",
+    accent: "#c03f78",
+    accentSoft: "rgba(192, 63, 120, 0.14)",
     collaboration: {
       name: "Luca Saboredo",
       url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
@@ -81,6 +87,120 @@ export const projects: Project[] = [
       "Salud"
     ],
     image: "/images/projects/azul-sanna.png",
+    accent: "#58758a",
+    accentSoft: "rgba(88, 117, 138, 0.15)",
     liveUrl: "https://licmazulsanna.com/"
+  },
+  {
+    title: "Santa Dominga",
+    type: "Sitio institucional multilingüe",
+    description:
+      "Sitio institucional para una productora argentina de arroz orgánico, orientado a comunicar el origen, el proceso productivo, las certificaciones y la propuesta comercial en mercados nacionales e internacionales.",
+    problem:
+      "Presentar una marca agroindustrial con claridad, respaldar la calidad y trazabilidad del producto y facilitar el contacto con potenciales clientes de distintos países.",
+    solution:
+      "Diseñamos y desarrollamos una experiencia responsive en español, inglés y portugués, con contenido institucional, producto, proceso, certificaciones, mercados internacionales, SEO técnico y canales de contacto comercial.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "SEO",
+      "Sitio multilingüe",
+      "Diseño responsive"
+    ],
+    image: "/images/projects/santa-dominga.jpeg",
+    accent: "#245b49",
+    accentSoft: "rgba(36, 91, 73, 0.15)",
+    liveUrl: "https://www.santadominga.com.ar/",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
+  },
+  {
+    title: "Uruguaí Yerba Mate",
+    type: "Sitio institucional + captación de distribuidores",
+    description:
+      "Sitio institucional para una marca entrerriana de yerba mate, creado para presentar su historia y variedades, comunicar novedades y generar consultas de distribuidores, comercios y cadenas.",
+    problem:
+      "Profesionalizar la presencia digital de la marca y convertir el interés comercial en consultas concretas desde un único sitio.",
+    solution:
+      "Desarrollamos una web responsive con rutas institucionales, novedades, landing de campaña para distribuidores, formularios validados con salida a WhatsApp, analítica y optimización SEO.",
+    technologies: [
+      "React",
+      "Vite",
+      "React Router",
+      "Tailwind CSS",
+      "Express",
+      "Google Tag Manager",
+      "WhatsApp",
+      "SEO"
+    ],
+    image: "/images/projects/uruguai.jpeg",
+    accent: "#8b6b2f",
+    accentSoft: "rgba(139, 107, 47, 0.16)",
+    liveUrl: "https://www.yerbamateuruguai.com/",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
+  },
+  {
+    title: "Mayma Bikinis",
+    type: "E-commerce",
+    description:
+      "Tienda online de bikinis con catálogo, variantes por talle y color, carrito, checkout, cálculo de envío, pagos online y una experiencia especial para personalizar cada conjunto.",
+    problem:
+      "Integrar en una sola plataforma la venta de productos con variantes, los pedidos personalizados, los medios de pago, los envíos y la gestión diaria del negocio.",
+    solution:
+      "Desarrollamos la tienda y su panel administrativo, con productos y pedidos en base de datos, checkout con Mercado Pago y transferencia, tarifas de envío, cupones, notificaciones y consultas personalizadas por WhatsApp.",
+    technologies: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Neon",
+      "Vercel Functions",
+      "Mercado Pago",
+      "Resend"
+    ],
+    image: "/images/projects/mayma.jpeg",
+    accent: "#c76568",
+    accentSoft: "rgba(199, 101, 104, 0.16)",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
+  },
+  {
+    title: "Cosas de Casa Deco",
+    type: "Catálogo e-commerce + pedidos por WhatsApp",
+    description:
+      "Catálogo online interactivo para una tienda de juguetes y decoración infantil, con productos, categorías, variantes y carrito; la compra se prepara en la web y la venta se cierra por WhatsApp.",
+    problem:
+      "Ordenar un catálogo amplio, simplificar la selección de productos y facilitar el cierre de cada pedido sin incorporar un sistema de pagos online.",
+    solution:
+      "Diseñamos y desarrollamos el catálogo con búsqueda, categorías, variantes, disponibilidad, carrito persistente y mensaje de pedido automático para WhatsApp, además de un panel para administrar productos, imágenes y configuración.",
+    technologies: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Zustand",
+      "Neon",
+      "Cloudinary",
+      "WhatsApp",
+      "Vercel"
+    ],
+    image: "/images/projects/cosas-de-casa-deco.jpeg",
+    accent: "#bc5d85",
+    accentSoft: "rgba(188, 93, 133, 0.16)",
+    liveUrl: "https://www.cosasdecasajugueteria.com.ar/",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
   }
 ];
