@@ -390,7 +390,10 @@ html.intro-ready .hero__visual.reveal--visible {
 
 .hero__visual {
   position: relative;
-  min-height: 500px;
+  display: flex;
+  min-height: 440px;
+  align-items: center;
+  justify-content: flex-end;
   animation: mockupFloat 8s ease-in-out infinite;
 }
 
@@ -460,9 +463,10 @@ html.intro-ready .hero__visual.reveal--visible {
 }
 
 .hero__visual > .image-placeholder {
-  width: 100%;
-  min-height: 500px;
-  height: 100%;
+  width: min(100%, 360px);
+  min-height: 440px;
+  height: auto;
+  aspect-ratio: 4 / 5;
 }
 
 .project-card__media .image-placeholder {
@@ -1845,6 +1849,19 @@ html.intro-ready .hero__visual.reveal--visible {
     min-height: 430px;
   }
 
+  .hero__visual {
+    min-height: 0;
+    justify-content: center;
+  }
+
+  .hero__visual > .image-placeholder,
+  .hero__visual .image-placeholder {
+    width: min(44vw, 300px);
+    min-height: unset;
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
   .card-grid,
   .technical__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2369,8 +2386,8 @@ html.intro-ready .hero__visual.reveal--visible {
 
   .hero__visual > .image-placeholder,
   .hero__visual .image-placeholder {
-    width: min(82vw, 320px);
-    max-width: 320px;
+    width: min(68vw, 260px);
+    max-width: 260px;
     min-height: unset;
     height: auto;
     aspect-ratio: 4 / 5;
@@ -2470,8 +2487,8 @@ html.intro-ready .hero__visual.reveal--visible {
 
   .hero__visual > .image-placeholder,
   .hero__visual .image-placeholder {
-    width: min(78vw, 300px);
-    max-width: 300px;
+    width: min(62vw, 225px);
+    max-width: 225px;
   }
 
   .contact__actions {
