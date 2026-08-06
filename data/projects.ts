@@ -61,6 +61,7 @@ export const projects: Project[] = [
     image: "/images/projects/xeneize-regaleria.png",
     accent: "#c03f78",
     accentSoft: "rgba(192, 63, 120, 0.14)",
+    liveUrl: "https://www.xeneizeregaleria.com.ar/",
     collaboration: {
       name: "Luca Saboredo",
       url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
@@ -90,6 +91,30 @@ export const projects: Project[] = [
     accent: "#58758a",
     accentSoft: "rgba(88, 117, 138, 0.15)",
     liveUrl: "https://licmazulsanna.com/"
+  },
+  {
+    title: "Katena",
+    type: "Sitio institucional + reservas",
+    description:
+      "Sitio institucional para Katena, un espacio profesional de entrenamiento postural y fuerza, pensado para presentar su propuesta, sus actividades y el trabajo del profesional a cargo.",
+    problem:
+      "Organizar la información del espacio, comunicar su enfoque de forma clara y facilitar tanto las consultas como el acceso a la reserva de clases.",
+    solution:
+      "Diseño y desarrollo de una web responsive con presentación institucional, actividades, K-Stretch, preguntas frecuentes, contacto por WhatsApp, ubicación y acceso al sistema externo de reservas Crossfy.",
+    technologies: [
+      "Next.js",
+      "React",
+      "JavaScript",
+      "CSS",
+      "Crossfy",
+      "WhatsApp",
+      "Vercel",
+      "Diseño responsive"
+    ],
+    image: "/images/projects/katena.png",
+    accent: "#3f86b3",
+    accentSoft: "rgba(63, 134, 179, 0.16)",
+    liveUrl: "https://www.katena.com.ar/"
   },
   {
     title: "Santa Dominga",
@@ -141,7 +166,7 @@ export const projects: Project[] = [
     image: "/images/projects/uruguai.jpeg",
     accent: "#8b6b2f",
     accentSoft: "rgba(139, 107, 47, 0.16)",
-    liveUrl: "https://www.yerbamateuruguai.com/",
+    liveUrl: "https://yerbamateuruguai.com/",
     collaboration: {
       name: "Luca Saboredo",
       url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
@@ -169,6 +194,7 @@ export const projects: Project[] = [
     image: "/images/projects/mayma.jpeg",
     accent: "#c76568",
     accentSoft: "rgba(199, 101, 104, 0.16)",
+    liveUrl: "https://www.maymabikinis.com.ar/",
     collaboration: {
       name: "Luca Saboredo",
       url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"

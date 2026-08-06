@@ -10,8 +10,10 @@ export function Hero() {
          Analista de Sistemas y estudiante avanzada de Licenciatura en Sistemas de Información.
         </p>
         <p className="hero__text hero__intro-item hero__intro-item--text">
-          Hago webs y sistemas simples para negocios que necesitan algo 
-          real, útil y bien pensado.
+          Soy curiosa, detallista y muy comprometida con lo que hago. Me gusta
+          entender qué necesita cada persona, ordenar sus ideas y transformarlas
+          en soluciones claras y útiles. Disfruto aprender, trabajar en equipo y
+          acompañar cada proyecto de cerca.
         </p>
       </div>
 
