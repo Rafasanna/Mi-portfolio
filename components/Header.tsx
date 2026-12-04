@@ -3,21 +3,18 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { LANGUAGE_STORAGE_KEY } from "@/components/LanguagePreference";
-import { ResumeAction } from "@/components/ResumeAction";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
 
-export function Header({ locale, resumeAvailable }: { locale: Locale; resumeAvailable: boolean }) {
+export function Header({ locale }: { locale: Locale; resumeAvailable?: boolean }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const labels = portfolioContent[locale].nav;
   const links = [
-    { label: labels.home, href: "#home" },
     { label: labels.about, href: "#about" },
     { label: labels.experience, href: "#experience" },
     { label: labels.projects, href: "#proyectos" },
     { label: labels.achievements, href: "#achievements" },
-    { label: labels.skills, href: "#skills" },
-    { label: labels.contact, href: "#contact" }
+    { label: labels.skills, href: "#skills" }
   ];
 
   useEffect(() => {
@@ -34,26 +31,36 @@ export function Header({ locale, resumeAvailable }: { locale: Locale; resumeAvai
   };
 
   return (
-    <header className={`site-header portfolio-header ${scrolled ? "site-header--scrolled" : ""}`}>
-      <Link className="brand" href="#home" onClick={() => setOpen(false)}>Rafaela Sanna</Link>
-      <nav className={`nav portfolio-nav ${open ? "nav--open" : ""}`} aria-label={locale === "en" ? "Main navigation" : "Navegación principal"} id="main-navigation">
-        {links.map((item) => <Link href={item.href} key={item.href} onClick={() => setOpen(false)}>{item.label}</Link>)}
-      </nav>
-      <div className="portfolio-header__actions">
-        <div className="language-switch" role="group" aria-label={labels.language}>
-          <button type="button" lang="en" aria-pressed={locale === "en"} onClick={() => changeLanguage("en")}>EN</button>
-          <span aria-hidden="true">/</span>
-          <button type="button" lang="es" aria-pressed={locale === "es"} onClick={() => changeLanguage("es")}>ES</button>
+    <header className={`site-header ${scrolled ? "site-header--scrolled" : ""} ${open ? "site-header--open" : ""}`}>
+      <div className="site-header__bar">
+        <Link className="brand" href="#home" onClick={() => setOpen(false)}>
+          <span className="brand__mark" aria-hidden="true">RS</span>
+          <span className="brand__name">Rafaela Sanna<span aria-hidden="true">.</span></span>
+        </Link>
+
+        <nav className={`site-nav ${open ? "site-nav--open" : ""}`} aria-label={locale === "en" ? "Main navigation" : "Navegación principal"} id="main-navigation">
+          {links.map((item) => <Link href={item.href} key={item.href} onClick={() => setOpen(false)}>{item.label}</Link>)}
+          <Link className="site-nav__contact" href="#contact" onClick={() => setOpen(false)}>{labels.contact}</Link>
+        </nav>
+
+        <div className="site-header__actions">
+          <div className="language-switch" role="group" aria-label={labels.language}>
+            <button type="button" lang="en" aria-pressed={locale === "en"} onClick={() => changeLanguage("en")}>EN</button>
+            <button type="button" lang="es" aria-pressed={locale === "es"} onClick={() => changeLanguage("es")}>ES</button>
+          </div>
+          <Link className="talk-pill" href="#contact" onClick={() => setOpen(false)}>
+            <span className="talk-pill__dot" aria-hidden="true" />
+            {labels.talk}
+          </Link>
+          <button
+            className={`menu-button ${open ? "menu-button--open" : ""}`}
+            type="button"
+            aria-label={open ? labels.closeMenu : labels.menu}
+            aria-controls="main-navigation"
+            aria-expanded={open}
+            onClick={() => setOpen((value) => !value)}
+          ><span /><span /></button>
         </div>
-        <ResumeAction available={resumeAvailable} className="portfolio-header__resume" label={labels.resume} locale={locale} />
-        <button
-          className={`menu-button ${open ? "menu-button--open" : ""}`}
-          type="button"
-          aria-label={open ? labels.closeMenu : labels.menu}
-          aria-controls="main-navigation"
-          aria-expanded={open}
-          onClick={() => setOpen((value) => !value)}
-        ><span /><span /></button>
       </div>
     </header>
   );
