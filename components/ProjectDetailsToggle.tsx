@@ -29,7 +29,7 @@ export function ProjectDetailsToggle({
         aria-expanded={isOpen}
         onClick={() => setIsOpen((value) => !value)}
       >
-        {isOpen ? (locale === "en" ? "Hide details" : "Ocultar detalles") : (locale === "en" ? "View details" : "Ver detalles")}
+        {isOpen ? (locale === "en" ? "See less" : "Ver menos") : (locale === "en" ? "See more" : "Ver más")}
         {isOpen ? (
           <ChevronUp aria-hidden="true" size={16} strokeWidth={1.9} />
         ) : (

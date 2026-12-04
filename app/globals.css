@@ -2297,7 +2297,38 @@ html.reveal-ready .reveal:not(.reveal--visible) {
   }
 
   .project-card__content {
-    padding: 20px 10px 10px;
+    padding: 16px 10px 8px;
+  }
+
+  /* Mobile: compact cards (photo, title, Lufinha tag). The rest shows with "Ver más". */
+  .project-card:not(:has(.project-details-wrap--open)) .project-card__meta,
+  .project-card:not(:has(.project-details-wrap--open)) .project-card__desc {
+    display: none;
+  }
+
+  .project-card__heading {
+    align-items: center;
+    margin: 0;
+  }
+
+  .project-card h3 {
+    font-size: 1.7rem;
+  }
+
+  .project-card__desc {
+    margin-top: 10px;
+  }
+
+  .project-card__meta {
+    margin-bottom: 10px;
+  }
+
+  .project-details-wrap {
+    padding-top: 12px;
+  }
+
+  .projects__list {
+    gap: 18px;
   }
 
   .contact-profile__actions .button {

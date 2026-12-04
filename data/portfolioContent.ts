@@ -76,7 +76,7 @@ export const portfolioContent = {
           evidenceUrl: "https://infouniversidades.edu.ar/noticia.php?id=6163&titulo=estudiantes_de_la_uner_se_destacaron_en_el_rally_latinoamericano_de_innovacion",
           certificateUrl: "/images/achievements/rally-certificate.jpeg",
           gallery: [
-            { src: "/images/achievements/enjambre-team.jpeg", alt: "Rafaela with the ENJAMBRE team at the innovation rally" },
+            { src: "/images/achievements/enjambre-team.jpeg", alt: "Rafaela with the ENJAMBRE team at the innovation rally", position: "100% 50%" },
             { src: "/images/achievements/rally-workshop.jpeg", alt: "The team working together during the rally" }
           ]
         },
@@ -248,7 +248,7 @@ export const portfolioContent = {
           evidenceUrl: "https://infouniversidades.edu.ar/noticia.php?id=6163&titulo=estudiantes_de_la_uner_se_destacaron_en_el_rally_latinoamericano_de_innovacion",
           certificateUrl: "/images/achievements/rally-certificate.jpeg",
           gallery: [
-            { src: "/images/achievements/enjambre-team.jpeg", alt: "Rafaela con el equipo ENJAMBRE en el Rally de Innovación" },
+            { src: "/images/achievements/enjambre-team.jpeg", alt: "Rafaela con el equipo ENJAMBRE en el Rally de Innovación", position: "100% 50%" },
             { src: "/images/achievements/rally-workshop.jpeg", alt: "El equipo trabajando durante el Rally" }
           ]
         },

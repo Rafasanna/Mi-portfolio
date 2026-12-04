@@ -85,7 +85,7 @@ export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
                     </a>
                   ) : null}
                 </div>
-                <p>{translated?.description ?? project.description}</p>
+                <p className="project-card__desc">{translated?.description ?? project.description}</p>
 
                 <ProjectDetailsToggle
                   isCollaborative={Boolean(project.collaboration)}
