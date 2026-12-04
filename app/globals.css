@@ -40,6 +40,8 @@
   --mono: var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --cursor-arrow: image-set(url("/cursors/arrow.png") 1x, url("/cursors/arrow@2x.png") 2x) 5 3, auto;
+  --cursor-pointer: image-set(url("/cursors/pointer.png") 1x, url("/cursors/pointer@2x.png") 2x) 5 3, pointer;
   --shell: min(1200px, calc(100% - 40px));
 }
 
@@ -55,6 +57,24 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 96px;
   -webkit-text-size-adjust: 100%;
+}
+
+html {
+  cursor: url("/cursors/arrow.png") 5 3, auto;
+  cursor: var(--cursor-arrow);
+}
+
+a,
+button,
+[role="tab"],
+summary,
+label {
+  cursor: url("/cursors/pointer.png") 5 3, pointer;
+  cursor: var(--cursor-pointer);
+}
+
+button:disabled {
+  cursor: not-allowed;
 }
 
 body {
@@ -173,7 +193,7 @@ main {
   font-size: 0.88rem;
   font-weight: 600;
   line-height: 1;
-  cursor: pointer;
+  cursor: var(--cursor-pointer);
   transition: transform 200ms var(--ease), background 200ms ease, border-color 200ms ease, color 200ms ease, box-shadow 200ms ease;
 }
 
@@ -394,7 +414,7 @@ main {
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.06em;
-  cursor: pointer;
+  cursor: var(--cursor-pointer);
   transition: background 200ms ease, color 200ms ease;
 }
 
@@ -448,7 +468,7 @@ main {
   border: 1px solid var(--line-strong);
   border-radius: 50%;
   background: transparent;
-  cursor: pointer;
+  cursor: var(--cursor-pointer);
 }
 
 .menu-button span {
@@ -586,7 +606,7 @@ main {
   color: var(--ink);
   font-size: 0.86rem;
   font-weight: 600;
-  cursor: pointer;
+  cursor: var(--cursor-pointer);
   transition: color 200ms ease;
 }
 
@@ -1177,7 +1197,7 @@ main {
   color: var(--ink);
   font-size: 0.86rem;
   font-weight: 600;
-  cursor: pointer;
+  cursor: var(--cursor-pointer);
 }
 
 .project-details-toggle:hover {
@@ -1309,7 +1329,7 @@ main {
   border: 0;
   border-radius: 999px;
   background: var(--silver);
-  cursor: pointer;
+  cursor: var(--cursor-pointer);
   transition: width 300ms var(--ease), background 200ms ease;
 }
 
@@ -1495,7 +1515,7 @@ main {
   background: none;
   color: var(--graphite);
   text-align: left;
-  cursor: pointer;
+  cursor: var(--cursor-pointer);
   transition: color 220ms ease;
 }
 
