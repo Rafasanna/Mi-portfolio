@@ -26,7 +26,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
     ...(origin ? { url: `${origin}${locale === "en" ? "/" : "/es"}` } : {}),
     image: origin ? `${origin}/images/rafayo.jpg` : undefined,
     alumniOf: { "@type": "CollegeOrUniversity", name: "Universidad Autónoma de Entre Ríos" },
-    sameAs: ["https://github.com/Rafasanna", "https://www.linkedin.com/in/rafaela-sanna-23a329371/"]
+    sameAs: ["https://github.com/Rafasanna", "https://www.linkedin.com/in/rafaela-sanna-23a329371/", "https://x.com/rafaelasanna"]
   };
 
   return (

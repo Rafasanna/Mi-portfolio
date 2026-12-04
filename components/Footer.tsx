@@ -24,6 +24,7 @@ export function Footer({ locale }: { locale: Locale }) {
         <div className="footer__socials">
           <a href="https://github.com/Rafasanna" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://www.linkedin.com/in/rafaela-sanna-23a329371/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://x.com/rafaelasanna" target="_blank" rel="noopener noreferrer">X</a>
         </div>
         <p>© {new Date().getFullYear()} · {footer.copyright}</p>
       </div>
