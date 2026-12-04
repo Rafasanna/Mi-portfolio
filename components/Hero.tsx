@@ -51,13 +51,13 @@ export function Hero({ locale }: { locale: Locale; resumeAvailable?: boolean }) 
         <div className="hero__portrait">
           <VisualImage alt={content.photo} label="Rafaela Sanna" priority quality={90} sizes="(max-width: 768px) 90vw, 480px" src="/images/rafayo.jpg" />
         </div>
-        <p className="hero__badge">
+        <a className="hero__badge" href="#lufinha-studio">
           <span aria-hidden="true" />
           {content.badge}
-        </p>
-        <a className="hero__card" href="#lufinha-studio">
+        </a>
+        <a className="hero__card" href="#education">
           <span className="hero__card-label">{content.cardLabel}</span>
-          <strong>Lufinha Studio</strong>
+          <strong>{content.cardTitle}</strong>
         </a>
       </div>
 

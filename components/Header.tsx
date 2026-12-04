@@ -39,8 +39,22 @@ export function Header({ locale }: { locale: Locale; resumeAvailable?: boolean }
         </Link>
 
         <nav className={`site-nav ${open ? "site-nav--open" : ""}`} aria-label={locale === "en" ? "Main navigation" : "Navegación principal"} id="main-navigation">
-          {links.map((item) => <Link href={item.href} key={item.href} onClick={() => setOpen(false)}>{item.label}</Link>)}
-          <Link className="site-nav__contact" href="#contact" onClick={() => setOpen(false)}>{labels.contact}</Link>
+          {links.map((item, index) => (
+            <Link href={item.href} key={item.href} onClick={() => setOpen(false)}>
+              <span aria-hidden="true" className="site-nav__num">{String(index + 1).padStart(2, "0")}</span>
+              {item.label}
+            </Link>
+          ))}
+          <div className="site-nav__footer">
+            <Link className="site-nav__talk" href="#contact" onClick={() => setOpen(false)}>
+              <span aria-hidden="true" className="talk-pill__dot" />
+              {labels.talk}
+            </Link>
+            <div className="site-nav__socials">
+              <a href="https://www.linkedin.com/in/rafaela-sanna-23a329371/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+              <a href="https://github.com/Rafasanna" rel="noopener noreferrer" target="_blank">GitHub</a>
+            </div>
+          </div>
         </nav>
 
         <div className="site-header__actions">

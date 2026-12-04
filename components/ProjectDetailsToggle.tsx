@@ -10,6 +10,8 @@ type ProjectDetailsToggleProps = {
   technologies?: string[];
   isCollaborative?: boolean;
   locale?: Locale;
+  type?: string;
+  description?: string;
 };
 
 export function ProjectDetailsToggle({
@@ -17,7 +19,9 @@ export function ProjectDetailsToggle({
   solution,
   technologies = [],
   isCollaborative = false,
-  locale = "es"
+  locale = "es",
+  type,
+  description
 }: ProjectDetailsToggleProps) {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -38,6 +42,13 @@ export function ProjectDetailsToggle({
       </button>
 
       <div className="project-details" aria-hidden={!isOpen}>
+        <div className="project-details__inner">
+        {description ? (
+          <div className="project-details__lead">
+            {type ? <span>{type}</span> : null}
+            <p>{description}</p>
+          </div>
+        ) : null}
         <div>
           <span>{locale === "en" ? "Challenge" : "Problema"}</span>
           <p>{problem}</p>
@@ -56,6 +67,7 @@ export function ProjectDetailsToggle({
             </div>
           </div>
         )}
+        </div>
       </div>
     </div>
   );

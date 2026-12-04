@@ -143,7 +143,11 @@ export const projects: Project[] = [
     image: "/images/projects/bpp-consultores.jpg",
     accent: "#665646",
     accentSoft: "rgba(102, 84, 70, 0.15)",
-    liveUrl: "https://www.bppconsultores.com/"
+    liveUrl: "https://www.bppconsultores.com/",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
   },
   {
     title: "Cosas de Casa Deco",
