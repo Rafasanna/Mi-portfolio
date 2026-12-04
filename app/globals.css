@@ -581,7 +581,7 @@ main {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 10px 24px;
   max-width: 36rem;
   margin-top: 48px;
@@ -595,7 +595,14 @@ main {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 18px;
+  justify-content: center;
+  gap: 32px;
+}
+
+.hero__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
 
 .hero__links a,
@@ -1428,14 +1435,48 @@ main {
   padding: clamp(26px, 3.5vw, 44px);
 }
 
-.education-profile__university {
-  margin-bottom: 18px;
-  color: var(--rose-text);
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+.education-profile__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+  color: var(--ink-2);
+  opacity: 0.78;
+  transition: opacity 300ms ease;
+}
+
+.education-profile__logo img {
+  width: auto;
+  height: 22px;
+  filter: grayscale(1) brightness(0.55) contrast(1.1);
+  transition: filter 400ms ease;
+}
+
+.education-profile__logo-divider {
+  width: 1px;
+  height: 20px;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+.education-profile__logo-fcyt {
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  transition: color 400ms ease;
+}
+
+.education-profile__logo:hover {
+  opacity: 1;
+}
+
+.education-profile__logo:hover img {
+  filter: none;
+}
+
+.education-profile__logo:hover .education-profile__logo-fcyt {
+  color: #11558f;
 }
 
 .education-profile__degree:last-child {

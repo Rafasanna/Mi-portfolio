@@ -8,6 +8,7 @@ type VisualImageProps = {
   className?: string;
   label: string;
   priority?: boolean;
+  quality?: number;
   sizes?: string;
   src: string;
 };
@@ -22,6 +23,7 @@ export function VisualImage({
   className = "",
   label,
   priority = false,
+  quality,
   sizes = "(max-width: 768px) 100vw, 42vw",
   src
 }: VisualImageProps) {
@@ -31,7 +33,7 @@ export function VisualImage({
 
   return (
     <div className={`image-placeholder image-placeholder--photo ${className}`.trim()}>
-      <Image alt={alt} className="visual-image__img" fill priority={priority} sizes={sizes} src={src} />
+      <Image alt={alt} className="visual-image__img" fill priority={priority} quality={quality} sizes={sizes} src={src} />
     </div>
   );
 }

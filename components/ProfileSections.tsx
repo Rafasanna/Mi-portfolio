@@ -90,7 +90,17 @@ export function EducationSection({ locale }: { locale: Locale }) {
       <SectionIntro eyebrow={content.eyebrow} title={content.title} />
       <div className="education-profile__grid">
         <div className="education-profile__main reveal">
-          <p className="education-profile__university">{content.university}</p>
+          <a
+            aria-label={`${content.university} · ${locale === "en" ? "Faculty of Science and Technology" : "Facultad de Ciencia y Tecnología"}`}
+            className="education-profile__logo"
+            href="https://fcyt.uader.edu.ar/"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <Image alt="" height={160} src="/images/uader-logo.png" width={788} />
+            <span aria-hidden="true" className="education-profile__logo-divider" />
+            <span aria-hidden="true" className="education-profile__logo-fcyt">FCyT</span>
+          </a>
           <div className="education-profile__degree"><h3>{content.degree}</h3><span>{content.degreeStatus}</span></div>
           <div className="education-profile__degree"><h3>{content.qualification}</h3><span>{content.qualificationStatus}</span></div>
         </div>

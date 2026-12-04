@@ -1,10 +1,9 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Sparkle } from "lucide-react";
 import { PushPin } from "@/components/PushPin";
-import { ResumeAction } from "@/components/ResumeAction";
 import { VisualImage } from "@/components/VisualImage";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
 
-export function Hero({ locale, resumeAvailable }: { locale: Locale; resumeAvailable: boolean }) {
+export function Hero({ locale }: { locale: Locale; resumeAvailable?: boolean }) {
   const content = portfolioContent[locale].hero;
   const [lead, highlight, close] = content.title;
 
@@ -36,11 +35,13 @@ export function Hero({ locale, resumeAvailable }: { locale: Locale; resumeAvaila
         </div>
 
         <div className="hero__meta">
-          <span>{content.location}</span>
           <div aria-label={locale === "en" ? "Professional profiles" : "Perfiles profesionales"} className="hero__links" role="group">
-            <a href="https://github.com/Rafasanna" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/rafaela-sanna-23a329371/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <ResumeAction available={resumeAvailable} className="hero__resume" label={content.resume} locale={locale} />
+            <a href="https://www.linkedin.com/in/rafaela-sanna-23a329371/" target="_blank" rel="noopener noreferrer">
+              LinkedIn <ArrowUpRight aria-hidden="true" size={14} strokeWidth={1.8} />
+            </a>
+            <a href="https://github.com/Rafasanna" target="_blank" rel="noopener noreferrer">
+              GitHub <ArrowUpRight aria-hidden="true" size={14} strokeWidth={1.8} />
+            </a>
           </div>
         </div>
       </div>
@@ -48,7 +49,7 @@ export function Hero({ locale, resumeAvailable }: { locale: Locale; resumeAvaila
       <div className="hero__visual reveal reveal--delay">
         <PushPin className="hero__pin" />
         <div className="hero__portrait">
-          <VisualImage alt={content.photo} label="Rafaela Sanna" priority sizes="(max-width: 768px) 78vw, 36vw" src="/images/rafayo.jpg" />
+          <VisualImage alt={content.photo} label="Rafaela Sanna" priority quality={90} sizes="(max-width: 768px) 90vw, 480px" src="/images/rafayo.jpg" />
         </div>
         <p className="hero__badge">
           <span aria-hidden="true" />
