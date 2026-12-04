@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Sparkle } from "lucide-react";
+import { PushPin } from "@/components/PushPin";
 import { ResumeAction } from "@/components/ResumeAction";
 import { VisualImage } from "@/components/VisualImage";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
@@ -45,6 +46,7 @@ export function Hero({ locale, resumeAvailable }: { locale: Locale; resumeAvaila
       </div>
 
       <div className="hero__visual reveal reveal--delay">
+        <PushPin className="hero__pin" />
         <div className="hero__portrait">
           <VisualImage alt={content.photo} label="Rafaela Sanna" priority sizes="(max-width: 768px) 78vw, 36vw" src="/images/rafayo.jpg" />
         </div>
