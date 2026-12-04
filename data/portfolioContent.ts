@@ -36,7 +36,7 @@ export const portfolioContent = {
     },
     experience: {
       eyebrow: "PROFESSIONAL EXPERIENCE",
-      title: "From client work to products of my own.",
+      title: "Software shaped by real needs.",
       intro: "I work across discovery, development, and product decisions, connecting technical execution with real operational needs.",
       roles: [
         {
@@ -50,19 +50,6 @@ export const portfolioContent = {
             "APIs, databases, and payment integrations",
             "Software delivery and direct client communication",
             "Technical and commercial decision-making"
-          ]
-        },
-        {
-          organization: "ODENSI",
-          role: "SaaS Product Development",
-          status: "In development",
-          description: "A software product in development for the digital management of dental clinics. The work brings together clinical workflows, scheduling, operations, and product strategy.",
-          highlights: [
-            "SaaS product development",
-            "Healthcare management workflows",
-            "Database architecture and data models",
-            "Scheduling and business operations",
-            "Product direction and prioritization"
           ]
         }
       ]
@@ -201,7 +188,7 @@ export const portfolioContent = {
     },
     experience: {
       eyebrow: "EXPERIENCIA PROFESIONAL",
-      title: "De proyectos para clientes a productos propios.",
+      title: "Software pensado para necesidades reales.",
       intro: "Participo en el descubrimiento, desarrollo y definición de productos, conectando la ejecución técnica con necesidades operativas reales.",
       roles: [
         {
@@ -215,19 +202,6 @@ export const portfolioContent = {
             "Integraciones de APIs, bases de datos y pagos",
             "Ciclo de desarrollo y comunicación directa con clientes",
             "Decisiones técnicas y comerciales"
-          ]
-        },
-        {
-          organization: "ODENSI",
-          role: "Desarrollo de producto SaaS",
-          status: "En desarrollo",
-          description: "Producto de software en desarrollo para digitalizar la gestión de clínicas odontológicas. Reúne flujos clínicos, agenda, operaciones y estrategia de producto.",
-          highlights: [
-            "Desarrollo de producto SaaS",
-            "Flujos de gestión de salud",
-            "Arquitectura de bases de datos y modelos de datos",
-            "Agenda y operaciones del negocio",
-            "Dirección y priorización del producto"
           ]
         }
       ]
