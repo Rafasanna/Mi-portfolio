@@ -18,105 +18,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Flor de Postre",
-    type: "Catálogo web + pedidos por WhatsApp",
-    description:
-      "Sitio web para una pastelería local, pensado para mostrar productos, menú diario y postres por encargo, permitiendo armar pedidos y enviarlos directamente por WhatsApp.",
-    problem:
-      "Centralizar productos, fotos, información y pedidos en un solo lugar.",
-    solution:
-      "Desarrollo frontend, diseño responsive, carrito, integración con WhatsApp, estructura de productos administrable y conexión con herramientas simples de gestión.",
-    technologies: [
-      "React",
-      "Vite",
-      "Google Sheets",
-      "Cloudinary",
-      "Vercel",
-      "WhatsApp"
-    ],
-    image: "/images/projects/flor-de-postre.png",
-    accent: "#b95678",
-    accentSoft: "rgba(185, 86, 120, 0.15)",
-    liveUrl: "https://flordepostre.com.ar/"
-  },
-  {
-    title: "Xeneize Regalería",
-    type: "E-commerce",
-    description:
-      "E-commerce desarrollado para vender productos a todo el país, con catálogo administrable, variantes de producto, carrito de compra y pagos integrados con Mercado Pago.",
-    problem:
-      "Crear una tienda online que permita mostrar productos con variantes, gestionar disponibilidad y facilitar compras desde cualquier punto del país.",
-    solution:
-      "Desarrollamos la lógica de productos, variantes, stock, carrito, flujo de compra e integración de pagos con Mercado Pago, cuidando que la experiencia sea clara y responsive.",
-    technologies: [
-      "React",
-      "Supabase",
-      "Base de datos",
-      "Variantes",
-      "Carrito",
-      "Mercado Pago",
-      "E-commerce",
-      "Administración"
-    ],
-    image: "/images/projects/xeneize-regaleria.png",
-    accent: "#c03f78",
-    accentSoft: "rgba(192, 63, 120, 0.14)",
-    liveUrl: "https://www.xeneizeregaleria.com.ar/",
-    collaboration: {
-      name: "Luca Saboredo",
-      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
-    }
-  },
-  {
-    title: "Azul Sanna",
-    type: "Sitio profesional",
-    description:
-      "Sitio web profesional para una Licenciada en Terapia Ocupacional, pensado para presentar su perfil, explicar qué es la Terapia Ocupacional, mostrar áreas de abordaje y facilitar el contacto y la solicitud de turnos por WhatsApp.",
-    problem:
-      "Centralizar la información profesional, explicar servicios de forma clara y generar un canal simple de contacto y reserva de turnos para pacientes y familias.",
-    solution:
-      "Diseño y desarrollo de una web clara, cálida y responsive, con secciones informativas, navegación simple, contenido profesional, accesos directos de contacto y solicitud de turnos por WhatsApp.",
-    technologies: [
-      "React",
-      "Diseño responsive",
-      "Vercel",
-      "WhatsApp",
-      "Reserva de turnos",
-      "Terapia Ocupacional",
-      "Web profesional",
-      "Contacto directo",
-      "Salud"
-    ],
-    image: "/images/projects/azul-sanna.png",
-    accent: "#58758a",
-    accentSoft: "rgba(88, 117, 138, 0.15)",
-    liveUrl: "https://licmazulsanna.com/"
-  },
-  {
-    title: "Katena",
-    type: "Sitio institucional + reservas",
-    description:
-      "Sitio institucional para Katena, un espacio profesional de entrenamiento postural y fuerza, pensado para presentar su propuesta, sus actividades y el trabajo del profesional a cargo.",
-    problem:
-      "Organizar la información del espacio, comunicar su enfoque de forma clara y facilitar tanto las consultas como el acceso a la reserva de clases.",
-    solution:
-      "Diseño y desarrollo de una web responsive con presentación institucional, actividades, K-Stretch, preguntas frecuentes, contacto por WhatsApp, ubicación y acceso al sistema externo de reservas Crossfy.",
-    technologies: [
-      "Next.js",
-      "React",
-      "JavaScript",
-      "CSS",
-      "Crossfy",
-      "WhatsApp",
-      "Vercel",
-      "Diseño responsive"
-    ],
-    image: "/images/projects/katena.png",
-    accent: "#3f86b3",
-    accentSoft: "rgba(63, 134, 179, 0.16)",
-    liveUrl: "https://www.katena.com.ar/"
-  },
-  {
     title: "Santa Dominga",
     type: "Sitio institucional multilingüe",
     description:
@@ -139,34 +40,6 @@ export const projects: Project[] = [
     accent: "#245b49",
     accentSoft: "rgba(36, 91, 73, 0.15)",
     liveUrl: "https://www.santadominga.com.ar/",
-    collaboration: {
-      name: "Luca Saboredo",
-      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
-    }
-  },
-  {
-    title: "Uruguaí Yerba Mate",
-    type: "Sitio institucional + captación de distribuidores",
-    description:
-      "Sitio institucional para una marca entrerriana de yerba mate, creado para presentar su historia y variedades, comunicar novedades y generar consultas de distribuidores, comercios y cadenas.",
-    problem:
-      "Profesionalizar la presencia digital de la marca y convertir el interés comercial en consultas concretas desde un único sitio.",
-    solution:
-      "Desarrollamos una web responsive con rutas institucionales, novedades, landing de campaña para distribuidores, formularios validados con salida a WhatsApp, analítica y optimización SEO.",
-    technologies: [
-      "React",
-      "Vite",
-      "React Router",
-      "Tailwind CSS",
-      "Express",
-      "Google Tag Manager",
-      "WhatsApp",
-      "SEO"
-    ],
-    image: "/images/projects/uruguai.jpeg",
-    accent: "#8b6b2f",
-    accentSoft: "rgba(139, 107, 47, 0.16)",
-    liveUrl: "https://yerbamateuruguai.com/",
     collaboration: {
       name: "Luca Saboredo",
       url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
@@ -201,6 +74,78 @@ export const projects: Project[] = [
     }
   },
   {
+    title: "Sistema Odontológico Completo",
+    type: "Sistema de gestión odontológica",
+    description:
+      "Sistema privado para centralizar pacientes, turnos, historia clínica, odontograma, tratamientos, presupuestos, pagos y la gestión diaria de un consultorio odontológico.",
+    problem:
+      "Reunir la información clínica y administrativa en una herramienta compartida, con acceso definido según el rol de cada integrante del equipo.",
+    solution:
+      "Diseñamos y desarrollamos un sistema modular con fichas de pacientes, odontograma FDI, historia clínica, agenda sincronizada con Google Calendar, tratamientos, presupuestos, pagos, reportes y gestión de roles y consultorios.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Hono",
+      "Cloudflare Workers",
+      "Neon PostgreSQL",
+      "Drizzle ORM",
+      "Google Calendar API",
+      "Cloudinary"
+    ],
+    image: "/images/projects/sistema-odontologico-completo.webp",
+    accent: "#087e79",
+    accentSoft: "rgba(8, 126, 121, 0.15)",
+    caseUrl: "https://www.lufinhastudio.dev/work/sistema-odontologico-completo",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
+  },
+  {
+    title: "Uruguaí Yerba Mate",
+    type: "Sitio institucional + captación de distribuidores",
+    description:
+      "Sitio institucional para una marca entrerriana de yerba mate, creado para presentar su historia y variedades, comunicar novedades y generar consultas de distribuidores, comercios y cadenas.",
+    problem:
+      "Profesionalizar la presencia digital de la marca y convertir el interés comercial en consultas concretas desde un único sitio.",
+    solution:
+      "Desarrollamos una web responsive con rutas institucionales, novedades, landing de campaña para distribuidores, formularios validados con salida a WhatsApp, analítica y optimización SEO.",
+    technologies: [
+      "React",
+      "Vite",
+      "React Router",
+      "Tailwind CSS",
+      "Express",
+      "Google Tag Manager",
+      "WhatsApp",
+      "SEO"
+    ],
+    image: "/images/projects/uruguai.jpeg",
+    accent: "#8b6b2f",
+    accentSoft: "rgba(139, 107, 47, 0.16)",
+    liveUrl: "https://yerbamateuruguai.com/",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
+  },
+  {
+    title: "BPP Consultores",
+    type: "Sitio institucional para asesoría profesional",
+    description:
+      "Sitio para un estudio de asesoramiento contable, impositivo, laboral y financiero, pensado para presentar sus servicios y facilitar el contacto con empresas, profesionales y organizaciones.",
+    problem:
+      "Reunir una propuesta de servicios amplia en una presencia digital clara, que ayude a potenciales clientes a entender el enfoque del estudio.",
+    solution:
+      "Una experiencia responsive con presentación institucional, áreas de servicio, contenido sobre el equipo y accesos directos a contacto.",
+    technologies: ["React", "Vite", "Diseño responsive"],
+    image: "/images/projects/bpp-consultores.jpg",
+    accent: "#665646",
+    accentSoft: "rgba(102, 84, 70, 0.15)",
+    liveUrl: "https://www.bppconsultores.com/"
+  },
+  {
     title: "Cosas de Casa Deco",
     type: "Catálogo e-commerce + pedidos por WhatsApp",
     description:
@@ -228,5 +173,104 @@ export const projects: Project[] = [
       name: "Luca Saboredo",
       url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
     }
+  },
+  {
+    title: "Xeneize Regalería",
+    type: "E-commerce",
+    description:
+      "E-commerce desarrollado para vender productos a todo el país, con catálogo administrable, variantes de producto, carrito de compra y pagos integrados con Mercado Pago.",
+    problem:
+      "Crear una tienda online que permita mostrar productos con variantes, gestionar disponibilidad y facilitar compras desde cualquier punto del país.",
+    solution:
+      "Desarrollamos la lógica de productos, variantes, stock, carrito, flujo de compra e integración de pagos con Mercado Pago, cuidando que la experiencia sea clara y responsive.",
+    technologies: [
+      "React",
+      "Supabase",
+      "Base de datos",
+      "Variantes",
+      "Carrito",
+      "Mercado Pago",
+      "E-commerce",
+      "Administración"
+    ],
+    image: "/images/projects/xeneize-regaleria.png",
+    accent: "#c03f78",
+    accentSoft: "rgba(192, 63, 120, 0.14)",
+    liveUrl: "https://www.xeneizeregaleria.com.ar/",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
+  },
+  {
+    title: "Flor de Postre",
+    type: "Catálogo web + pedidos por WhatsApp",
+    description:
+      "Sitio web para una pastelería local, pensado para mostrar productos, menú diario y postres por encargo, permitiendo armar pedidos y enviarlos directamente por WhatsApp.",
+    problem:
+      "Centralizar productos, fotos, información y pedidos en un solo lugar.",
+    solution:
+      "Desarrollo frontend, diseño responsive, carrito, integración con WhatsApp, estructura de productos administrable y conexión con herramientas simples de gestión.",
+    technologies: [
+      "React",
+      "Vite",
+      "Google Sheets",
+      "Cloudinary",
+      "Vercel",
+      "WhatsApp"
+    ],
+    image: "/images/projects/flor-de-postre.png",
+    accent: "#b95678",
+    accentSoft: "rgba(185, 86, 120, 0.15)",
+    liveUrl: "https://flordepostre.com.ar/"
+  },
+  {
+    title: "Katena",
+    type: "Sitio institucional + reservas",
+    description:
+      "Sitio institucional para Katena, un espacio profesional de entrenamiento postural y fuerza, pensado para presentar su propuesta, sus actividades y el trabajo del profesional a cargo.",
+    problem:
+      "Organizar la información del espacio, comunicar su enfoque de forma clara y facilitar tanto las consultas como el acceso a la reserva de clases.",
+    solution:
+      "Diseño y desarrollo de una web responsive con presentación institucional, actividades, K-Stretch, preguntas frecuentes, contacto por WhatsApp, ubicación y acceso al sistema externo de reservas Crossfy.",
+    technologies: [
+      "Next.js",
+      "React",
+      "JavaScript",
+      "CSS",
+      "Crossfy",
+      "WhatsApp",
+      "Vercel",
+      "Diseño responsive"
+    ],
+    image: "/images/projects/katena.png",
+    accent: "#3f86b3",
+    accentSoft: "rgba(63, 134, 179, 0.16)",
+    liveUrl: "https://www.katena.com.ar/"
+  },
+  {
+    title: "Azul Sanna",
+    type: "Sitio profesional",
+    description:
+      "Sitio web profesional para una Licenciada en Terapia Ocupacional, pensado para presentar su perfil, explicar qué es la Terapia Ocupacional, mostrar áreas de abordaje y facilitar el contacto y la solicitud de turnos por WhatsApp.",
+    problem:
+      "Centralizar la información profesional, explicar servicios de forma clara y generar un canal simple de contacto y reserva de turnos para pacientes y familias.",
+    solution:
+      "Diseño y desarrollo de una web clara, cálida y responsive, con secciones informativas, navegación simple, contenido profesional, accesos directos de contacto y solicitud de turnos por WhatsApp.",
+    technologies: [
+      "React",
+      "Diseño responsive",
+      "Vercel",
+      "WhatsApp",
+      "Reserva de turnos",
+      "Terapia Ocupacional",
+      "Web profesional",
+      "Contacto directo",
+      "Salud"
+    ],
+    image: "/images/projects/azul-sanna.png",
+    accent: "#58758a",
+    accentSoft: "rgba(88, 117, 138, 0.15)",
+    liveUrl: "https://licmazulsanna.com/"
   }
 ];

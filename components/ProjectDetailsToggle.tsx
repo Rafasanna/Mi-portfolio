@@ -2,19 +2,22 @@
 
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { useState } from "react";
+import type { Locale } from "@/data/portfolioContent";
 
 type ProjectDetailsToggleProps = {
   problem: string;
   solution: string;
   technologies?: string[];
   isCollaborative?: boolean;
+  locale?: Locale;
 };
 
 export function ProjectDetailsToggle({
   problem,
   solution,
   technologies = [],
-  isCollaborative = false
+  isCollaborative = false,
+  locale = "es"
 }: ProjectDetailsToggleProps) {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -26,7 +29,7 @@ export function ProjectDetailsToggle({
         aria-expanded={isOpen}
         onClick={() => setIsOpen((value) => !value)}
       >
-        {isOpen ? "Ocultar detalles" : "Ver detalles"}
+        {isOpen ? (locale === "en" ? "Hide details" : "Ocultar detalles") : (locale === "en" ? "View details" : "Ver detalles")}
         {isOpen ? (
           <ChevronUp aria-hidden="true" size={16} strokeWidth={1.9} />
         ) : (
@@ -36,16 +39,16 @@ export function ProjectDetailsToggle({
 
       <div className="project-details" aria-hidden={!isOpen}>
         <div>
-          <span>Problema</span>
+          <span>{locale === "en" ? "Challenge" : "Problema"}</span>
           <p>{problem}</p>
         </div>
         <div>
-          <span>{isCollaborative ? "Qué hicimos" : "Qué hice"}</span>
+          <span>{locale === "en" ? (isCollaborative ? "What we built" : "What I built") : (isCollaborative ? "Qué hicimos" : "Qué hice")}</span>
           <p>{solution}</p>
         </div>
         {technologies && technologies.length > 0 && (
           <div>
-            <span>Tecnologías</span>
+            <span>{locale === "en" ? "Technology" : "Tecnologías"}</span>
             <div className="tags">
               {technologies.map((tech) => (
                 <span key={tech}>{tech}</span>

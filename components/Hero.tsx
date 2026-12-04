@@ -1,30 +1,34 @@
+import { ResumeAction } from "@/components/ResumeAction";
 import { VisualImage } from "@/components/VisualImage";
+import { portfolioContent, type Locale } from "@/data/portfolioContent";
 
-export function Hero() {
+export function Hero({ locale, resumeAvailable }: { locale: Locale; resumeAvailable: boolean }) {
+  const content = portfolioContent[locale].hero;
+
   return (
-    <section className="hero section-shell" id="sobre-mi">
-      <div className="hero__content reveal">
-        <p className="eyebrow hero__intro-item hero__intro-item--eyebrow">ANALISTA DE SISTEMAS</p>
-        <h1 className="hero__intro-item hero__intro-item--title">Rafaela Sanna</h1>
-        <p className="hero__subtitle hero__intro-item hero__intro-item--subtitle">
-         Analista de Sistemas y estudiante avanzada de Licenciatura en Sistemas de Información.
-        </p>
-        <p className="hero__text hero__intro-item hero__intro-item--text">
-          Soy curiosa, detallista y muy comprometida con lo que hago. Me gusta
-          entender qué necesita cada persona, ordenar sus ideas y transformarlas
-          en soluciones claras y útiles. Disfruto aprender, trabajar en equipo y
-          acompañar cada proyecto de cerca.
-        </p>
+    <section className="hero hero-profile section-shell" id="home">
+      <div className="hero__content reveal" id="sobre-mi">
+        <p className="hero-profile__role">{content.role}</p>
+        <h1>Rafaela Sanna<span aria-hidden="true">.</span></h1>
+        <p className="hero-profile__headline">{content.headline}</p>
+        <p className="hero__text">{content.description}</p>
+        <p className="hero-profile__secondary">{content.second}</p>
+        <div className="hero-profile__actions">
+          <a className="button button--primary" href="#proyectos">{content.work}</a>
+          <ResumeAction available={resumeAvailable} className="button button--secondary" label={content.resume} locale={locale} />
+          <a className="button button--ghost" href="#contact">{content.connect}</a>
+        </div>
+        <div className="hero-profile__meta">
+          <span>{content.location}</span>
+          <div aria-label={locale === "en" ? "Professional profiles" : "Perfiles profesionales"} className="hero-profile__socials" role="group">
+            <a href="https://github.com/Rafasanna" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/rafaela-sanna-23a329371/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
       </div>
-
-      <div className="hero__visual reveal reveal--delay">
-        <VisualImage
-          alt="Rafaela Sanna"
-          label="Foto personal"
-          priority
-          sizes="(max-width: 768px) 100vw, 40vw"
-          src="/images/rafaela-sanna.jpg"
-        />
+      <div className="hero__visual hero-profile__visual reveal reveal--delay">
+        <VisualImage alt={content.photo} label="Rafaela Sanna" priority sizes="(max-width: 768px) 70vw, 34vw" src="/images/rafayo.jpg" />
+        <span className="hero-profile__portrait-caption">Rafaela Sanna · Argentina</span>
       </div>
     </section>
   );
