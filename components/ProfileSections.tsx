@@ -28,7 +28,7 @@ export function ExperienceSection({ locale }: { locale: Locale }) {
 
   return (
     <section className="experience-profile section-shell" id="experience">
-      <SectionIntro eyebrow={content.eyebrow} title={content.title} text={content.intro} />
+      <SectionIntro eyebrow={content.eyebrow} title={content.title} />
       <div className="experience-profile__timeline">
         {content.roles.map((role) => (
           <article className="experience-profile__item reveal" id={role.organization === "Lufinha Studio" ? "lufinha-studio" : undefined} key={role.organization}>
@@ -40,7 +40,7 @@ export function ExperienceSection({ locale }: { locale: Locale }) {
             <div className="experience-profile__body">
               <h3>{role.role}</h3>
               <p>{role.description}</p>
-              <ul>{role.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul>
+              <ul className="experience-profile__tags">{role.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul>
             </div>
           </article>
         ))}
@@ -54,7 +54,7 @@ export function AchievementsSection({ locale }: { locale: Locale }) {
 
   return (
     <section className="achievements-profile section-shell" id="achievements">
-      <SectionIntro eyebrow={content.eyebrow} title={content.title} text={content.intro} />
+      <SectionIntro eyebrow={content.eyebrow} title={content.title} />
       <div className="achievements-profile__grid">
         {content.cards.map((card) => (
           <article className="achievements-profile__card reveal" key={card.event}>
@@ -94,7 +94,6 @@ export function EducationSection({ locale }: { locale: Locale }) {
           <p className="education-profile__university">{content.university}</p>
           <div className="education-profile__degree"><h3>{content.degree}</h3><span>{content.degreeStatus}</span></div>
           <div className="education-profile__degree"><h3>{content.qualification}</h3><span>{content.qualificationStatus}</span></div>
-          <p className="education-profile__description">{content.description}</p>
         </div>
         <div className="education-profile__areas reveal">
           <h3>{content.areasLabel}</h3>

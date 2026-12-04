@@ -17,7 +17,7 @@ export const portfolioContent = {
     hero: {
       chip: "Open to global opportunities",
       title: ["I analyze & build", "digital products", "with purpose."],
-      intro: "I'm Rafaela Sanna, a Systems Analyst and software developer based in Argentina. I build products that connect technology, data, and business strategy, from discovery to launch.",
+      intro: "I'm Rafaela Sanna, a Systems Analyst and software developer from Argentina, building products where technology, data, and business meet.",
       cardLabel: "Co-founder",
       badge: "Systems Analyst · 2026",
       scroll: "Scroll",
@@ -25,7 +25,7 @@ export const portfolioContent = {
       headline: "Building technology that solves real-world problems.",
       description: "I'm a Systems Analyst and final-stage Information Systems undergraduate based in Argentina. I build software products that connect technology, data, and business strategy to solve meaningful problems.",
       second: "I'm passionate about entrepreneurship, innovation, artificial intelligence, and turning ideas into real, scalable solutions.",
-      location: "Based in Argentina · Open to global opportunities",
+      location: "Based in Argentina",
       work: "Explore my work",
       resume: "Download résumé",
       connect: "Let's connect",
@@ -35,9 +35,8 @@ export const portfolioContent = {
       eyebrow: "ABOUT ME",
       title: "A systems perspective. A builder's mindset.",
       paragraphs: [
-        "I'm a software developer and Systems Analyst with a strong interest in building products at the intersection of technology, business, and innovation.",
-        "My experience combines academic training, software built for real clients, entrepreneurial work, and collaborative innovation challenges. I enjoy understanding complex problems and turning ideas into useful products.",
-        "I learn independently, work well with people from different disciplines, and explore how software, data, and artificial intelligence can support better decisions. I want to contribute to ambitious teams and grow within the global technology ecosystem."
+        "I build software where technology, business, and innovation meet.",
+        "My work spans client projects at Lufinha Studio, innovation challenges, and a systems degree. I like understanding complex problems and turning them into products people actually use."
       ],
       note: "Curious by nature. Practical in execution. Always interested in what a product makes possible.",
       photoAlt: "Rafaela Sanna at a collaborative innovation event"
@@ -90,13 +89,6 @@ export const portfolioContent = {
             { src: "/images/achievements/stugo-team.jpeg", alt: "Rafaela and the STUGO team at CiudadanIA" },
             { src: "/images/achievements/stugo-app.jpeg", alt: "Home screen of the STUGO mobile app" }
           ]
-        },
-        {
-          event: "Systems Analyst",
-          year: "2026",
-          recognition: "Qualification completed",
-          description: "Completed the Systems Analyst qualification at Universidad Autónoma de Entre Ríos.",
-          gallery: []
         }
       ]
     },
@@ -146,7 +138,7 @@ export const portfolioContent = {
     beyond: {
       eyebrow: "BEYOND THE CODE",
       title: "I start with the problem, not the feature list.",
-      description: "My systems background helps me look at the people, process, data, and business context around a product. Good software should remain useful after launch.",
+      description: "I look at the people, processes, data, and business around a product. Good software should stay useful long after launch.",
       questions: [
         "What problem are we solving?",
         "Who are we building for?",
@@ -157,7 +149,7 @@ export const portfolioContent = {
     contact: {
       eyebrow: "LET'S CONNECT",
       title: "Let's build something meaningful.",
-      description: "I'm interested in connecting with ambitious teams, founders, and technology professionals worldwide. I'm particularly drawn to software development, innovative products, startup environments, and opportunities where technology creates real impact.",
+      description: "Open to teams, founders, and roles where technology creates real impact, remote or international.",
       interests: ["International opportunities", "Remote collaboration", "Startup ecosystems", "Innovation challenges & hackathons", "Software & product development", "Professional networking"],
       email: "Email me",
       linkedin: "Connect on LinkedIn",
@@ -188,7 +180,7 @@ export const portfolioContent = {
     hero: {
       chip: "Abierta a oportunidades globales",
       title: ["Analizo y construyo", "productos digitales", "con propósito."],
-      intro: "Soy Rafaela Sanna, Analista de Sistemas y desarrolladora de software en Argentina. Construyo productos que conectan tecnología, datos y estrategia de negocio, desde el análisis hasta el lanzamiento.",
+      intro: "Soy Rafaela Sanna, Analista de Sistemas y desarrolladora de software en Argentina. Creo productos donde se cruzan tecnología, datos y negocio.",
       cardLabel: "Cofundadora",
       badge: "Analista de Sistemas · 2026",
       scroll: "Scroll",
@@ -196,7 +188,7 @@ export const portfolioContent = {
       headline: "Construyo tecnología que resuelve problemas reales.",
       description: "Soy Analista de Sistemas y estudiante avanzada de la Licenciatura en Sistemas de Información en Argentina. Desarrollo productos de software que conectan tecnología, datos y estrategia de negocios para resolver problemas con sentido.",
       second: "Me interesan el emprendedurismo, la innovación, la inteligencia artificial y transformar ideas en soluciones reales y escalables.",
-      location: "Desde Argentina · Abierta a oportunidades globales",
+      location: "Desde Argentina",
       work: "Explorar proyectos",
       resume: "Descargar CV",
       connect: "Conectemos",
@@ -206,9 +198,8 @@ export const portfolioContent = {
       eyebrow: "SOBRE MÍ",
       title: "Mirada de sistemas. Mentalidad de producto.",
       paragraphs: [
-        "Soy desarrolladora de software y Analista de Sistemas. Me interesa crear productos en el cruce entre tecnología, negocios e innovación.",
-        "Mi experiencia combina formación académica, software desarrollado para clientes reales, trabajo emprendedor y desafíos de innovación en equipo. Disfruto comprender problemas complejos y convertir ideas en productos útiles.",
-        "Aprendo de manera autónoma, trabajo con personas de distintas disciplinas y exploro cómo el software, los datos y la inteligencia artificial pueden mejorar las decisiones. Quiero aportar a equipos ambiciosos y crecer dentro del ecosistema tecnológico internacional."
+        "Construyo software donde se cruzan tecnología, negocio e innovación.",
+        "Mi trabajo combina proyectos para clientes en Lufinha Studio, desafíos de innovación y mi formación en sistemas. Me gusta entender problemas complejos y convertirlos en productos que la gente realmente usa."
       ],
       note: "Curiosa por naturaleza. Práctica al construir. Atenta a lo que un producto puede hacer posible.",
       photoAlt: "Rafaela Sanna en una jornada de innovación colaborativa"
@@ -261,13 +252,6 @@ export const portfolioContent = {
             { src: "/images/achievements/stugo-team.jpeg", alt: "Rafaela con el equipo STUGO en CiudadanIA" },
             { src: "/images/achievements/stugo-app.jpeg", alt: "Pantalla de inicio de la aplicación STUGO" }
           ]
-        },
-        {
-          event: "Analista de Sistemas",
-          year: "2026",
-          recognition: "Título completado",
-          description: "Completé la titulación de Analista de Sistemas en la Universidad Autónoma de Entre Ríos.",
-          gallery: []
         }
       ]
     },
@@ -317,7 +301,7 @@ export const portfolioContent = {
     beyond: {
       eyebrow: "MÁS ALLÁ DEL CÓDIGO",
       title: "Empiezo por el problema, antes que por la lista de funciones.",
-      description: "Mi formación en sistemas me ayuda a mirar a las personas, los procesos, los datos y el contexto de negocio que rodean a un producto. Un buen software debe seguir siendo útil después del lanzamiento.",
+      description: "Miro a las personas, los procesos, los datos y el negocio que rodean a un producto. Un buen software tiene que seguir siendo útil mucho después del lanzamiento.",
       questions: [
         "¿Qué problema estamos resolviendo?",
         "¿Para quién estamos construyendo?",
@@ -328,7 +312,7 @@ export const portfolioContent = {
     contact: {
       eyebrow: "CONECTEMOS",
       title: "Construyamos algo que importe.",
-      description: "Me interesa conectar con equipos ambiciosos, founders y profesionales de tecnología de todo el mundo. Me atraen especialmente el desarrollo de software, los productos innovadores, las startups y las oportunidades donde la tecnología genera un impacto real.",
+      description: "Abierta a equipos, founders y roles donde la tecnología genere impacto real, en remoto o a nivel internacional.",
       interests: ["Oportunidades internacionales", "Colaboración remota", "Ecosistemas startup", "Desafíos de innovación y hackathons", "Software y desarrollo de producto", "Networking profesional"],
       email: "Escribime",
       linkedin: "Conectemos en LinkedIn",

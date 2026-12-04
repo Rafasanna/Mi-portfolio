@@ -45,7 +45,6 @@ export function Hero({ locale, resumeAvailable }: { locale: Locale; resumeAvaila
       </div>
 
       <div className="hero__visual reveal reveal--delay">
-        <div className="hero__lenses" aria-hidden="true"><span /><span /><span /></div>
         <div className="hero__portrait">
           <VisualImage alt={content.photo} label="Rafaela Sanna" priority sizes="(max-width: 768px) 78vw, 36vw" src="/images/rafayo.jpg" />
         </div>

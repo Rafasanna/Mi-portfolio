@@ -1,11 +1,10 @@
-import { Button } from "@/components/Button";
 import { ProjectDetailsToggle } from "@/components/ProjectDetailsToggle";
 import { SectionIntro } from "@/components/SectionIntro";
 import { VisualImage } from "@/components/VisualImage";
 import { projects } from "@/data/projects";
 import { projectTranslations, translateTechnology } from "@/data/projectTranslations";
 import type { Locale } from "@/data/portfolioContent";
-import { ExternalLink } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import type { CSSProperties } from "react";
 
 export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
@@ -14,7 +13,7 @@ export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
       <SectionIntro
         eyebrow={locale === "en" ? "PROJECTS" : "PROYECTOS"}
         title={locale === "en" ? "Selected work" : "Proyectos destacados"}
-        text={locale === "en" ? "Real products and client work where software, systems thinking, and design meet practical needs." : "Una selección de trabajos donde el diseño, el desarrollo y la lógica de sistemas se combinan para resolver necesidades reales."}
+        text={locale === "en" ? "Client work and products where design, development, and systems thinking meet real needs." : "Trabajos para clientes y productos donde el diseño, el desarrollo y la lógica de sistemas resuelven necesidades reales."}
       />
 
       <div className="projects__list">
@@ -42,6 +41,12 @@ export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
               } as CSSProperties}
             >
               <div className="project-card__media">
+                {project.collaboration ? (
+                  <span className="project-card__studio">
+                    <span aria-hidden="true">LF</span>
+                    {locale === "en" ? "With Lufinha Studio" : "Con Lufinha Studio"}
+                  </span>
+                ) : null}
                 {projectUrl ? (
                   <a
                     aria-label={`${projectLinkLabel} de ${project.title}`}
@@ -59,18 +64,27 @@ export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
               </div>
               <div className="project-card__content">
                 <div className="project-card__meta">
-                  <p className="project-type">{translated?.type ?? project.type}</p>
+                  <p className="project-type">
+                    {translated?.type ?? project.type}
+                  </p>
                   <span aria-hidden="true" className="project-card__index">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <h3>{project.title}</h3>
-                {project.collaboration ? (
-                  <p className="project-collaboration">
-                    {locale === "en" ? "Built with" : "Proyecto desarrollado por"}{" "}
-                    <a href="#lufinha-studio">Lufinha Studio</a>
-                  </p>
-                ) : null}
+                <div className="project-card__heading">
+                  <h3>{project.title}</h3>
+                  {projectUrl ? (
+                    <a
+                      aria-label={`${projectLinkLabel}: ${project.title}`}
+                      className="project-card__link"
+                      href={projectUrl}
+                      rel="noopener noreferrer"
+                      target="_blank"
+                    >
+                      <ArrowUpRight aria-hidden="true" size={18} strokeWidth={1.8} />
+                    </a>
+                  ) : null}
+                </div>
                 <p>{translated?.description ?? project.description}</p>
 
                 <ProjectDetailsToggle
@@ -80,21 +94,6 @@ export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
                   solution={translated?.solution ?? project.solution}
                   technologies={locale === "en" ? project.technologies.map(translateTechnology) : project.technologies}
                 />
-                <div className="project-card__actions">
-                  {projectUrl ? (
-                    <Button
-                      href={projectUrl}
-                      rel="noopener noreferrer"
-                      target="_blank"
-                      variant={index % 2 === 0 ? "primary" : "secondary"}
-                    >
-                      {projectLinkLabel}
-                      <ExternalLink aria-hidden="true" size={15} strokeWidth={1.8} />
-                    </Button>
-                  ) : (
-                    <span className="button button--secondary button--disabled">{locale === "en" ? "Coming soon" : "Próximamente"}</span>
-                  )}
-                </div>
               </div>
             </article>
           );

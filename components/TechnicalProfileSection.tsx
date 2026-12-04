@@ -6,13 +6,24 @@ export function TechnicalProfileSection({ locale }: { locale: Locale }) {
 
   return (
     <section className="skill-profile section-shell" id="skills">
-      <div id="perfil-tecnico"><SectionIntro eyebrow={content.eyebrow} title={content.title} text={content.intro} /></div>
-      <div className="skill-profile__grid">
+      <div id="perfil-tecnico"><SectionIntro eyebrow={content.eyebrow} title={content.title} /></div>
+      <div className="skill-profile__legend reveal" aria-hidden="true">
+        <span className="skill-profile__key">{content.applied}</span>
+        <span className="skill-profile__key skill-profile__key--academic">{content.academic}</span>
+      </div>
+      <div className="skill-profile__list">
         {content.categories.map((category) => (
-          <article className="skill-profile__card reveal" key={category.title}>
+          <article className="skill-profile__row reveal" key={category.title}>
             <h3>{category.title}</h3>
-            {category.applied.length > 0 && <div className="skill-profile__group"><p>{content.applied}</p><div className="skill-profile__tags">{category.applied.map((skill) => <span key={skill}>{skill}</span>)}</div></div>}
-            {category.academic.length > 0 && <div className="skill-profile__group"><p>{content.academic}</p><div className="skill-profile__tags skill-profile__tags--academic">{category.academic.map((skill) => <span key={skill}>{skill}</span>)}</div></div>}
+            <ul className="skill-profile__tags">
+              {category.applied.map((skill) => <li key={skill}>{skill}</li>)}
+              {category.academic.map((skill) => (
+                <li className="skill-profile__tag--academic" key={skill}>
+                  {skill}
+                  <span className="sr-only"> ({content.academic})</span>
+                </li>
+              ))}
+            </ul>
           </article>
         ))}
       </div>

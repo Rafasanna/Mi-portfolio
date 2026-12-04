@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { AboutSection, AchievementsSection, EducationSection, ExperienceSection, InterestsSection } from "@/components/ProfileSections";
+import { AboutSection, AchievementsSection, EducationSection, ExperienceSection } from "@/components/ProfileSections";
 import { ContactCTA } from "@/components/ContactCTA";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -43,7 +43,6 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
         <AchievementsSection locale={locale} />
         <EducationSection locale={locale} />
         <TechnicalProfileSection locale={locale} />
-        <InterestsSection locale={locale} />
         <PositioningSection locale={locale} />
         <ContactCTA locale={locale} resumeAvailable={resumeAvailable} />
       </main>
