@@ -131,6 +131,25 @@ export const projects: Project[] = [
     }
   },
   {
+    title: "CoFi Lab Creativo",
+    type: "Sitio para laboratorio creativo",
+    description:
+      "Sitio para un laboratorio creativo de estrategia de marca y contenido para redes, pensado para mostrar sus servicios, sus clientes y su forma de trabajar con una identidad visual fuerte.",
+    problem:
+      "Transmitir la personalidad de la marca y presentar servicios, casos de clientes y testimonios de forma clara, llevando a las marcas interesadas a contar su idea.",
+    solution:
+      "Desarrollamos un sitio responsive con secciones de servicios, casos de clientes, testimonios, equipo y formulario de contacto, con imágenes optimizadas y metadatos para compartir en redes.",
+    technologies: ["Next.js", "React", "Cloudinary", "Vercel", "SEO"],
+    image: "/images/projects/cofi-lab.jpeg",
+    accent: "#5d6fd8",
+    accentSoft: "rgba(174, 191, 255, 0.28)",
+    liveUrl: "https://www.cofilabcreativo.com/",
+    collaboration: {
+      name: "Luca Saboredo",
+      url: "https://www.linkedin.com/in/luca-saboredo-066b242a8/"
+    }
+  },
+  {
     title: "BPP Consultores",
     type: "Sitio institucional para asesoría profesional",
     description:

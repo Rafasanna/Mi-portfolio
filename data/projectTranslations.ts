@@ -29,6 +29,12 @@ export const projectTranslations: Record<string, {
     problem: "Strengthen the brand's digital presence and turn commercial interest into concrete inquiries from a single website.",
     solution: "We built a responsive site with brand content, news, a distributor campaign page, validated forms connected to WhatsApp, analytics, and SEO improvements."
   },
+  "CoFi Lab Creativo": {
+    type: "Creative studio website",
+    description: "A website for a creative lab focused on brand strategy and social media content, built to showcase its services, clients, and way of working with a bold visual identity.",
+    problem: "Convey the brand's personality and present services, client cases, and testimonials clearly, guiding interested brands to share their idea.",
+    solution: "We built a responsive site with services, client cases, testimonials, team, and a contact form, with optimized images and social sharing metadata."
+  },
   "BPP Consultores": {
     type: "Professional services website",
     description: "A website for an accounting and advisory practice, presenting its tax, labor, financial, and consulting services to companies, professionals, and organizations.",
