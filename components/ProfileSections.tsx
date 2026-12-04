@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { AchievementGallery } from "@/components/AchievementGallery";
+import { PushPin } from "@/components/PushPin";
 import { SectionIntro } from "@/components/SectionIntro";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
 
@@ -14,6 +15,7 @@ export function AboutSection({ locale }: { locale: Locale }) {
           {content.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </div>
         <aside className="about-profile__note reveal">
+          <PushPin className="about-profile__pin" />
           <div className="about-profile__photo">
             <Image alt={content.photoAlt} fill sizes="(max-width: 800px) 90vw, 30vw" src="/images/rafaela-at-event.jpeg" />
           </div>
