@@ -668,10 +668,10 @@ main {
 
 .hero__pin {
   position: absolute;
-  top: -7%;
-  right: 11%;
+  top: -2%;
+  right: 15%;
   z-index: 3;
-  width: clamp(78px, 9vw, 124px);
+  width: clamp(40px, 4vw, 56px);
   filter: drop-shadow(10px 14px 10px rgba(30, 29, 34, 0.2));
   transform: rotate(38deg);
   transform-origin: 50% 90%;
@@ -863,11 +863,11 @@ main {
 
 .about-profile__pin {
   position: absolute;
-  top: -34px;
+  top: -24px;
   left: 50%;
   z-index: 2;
-  width: 58px;
-  margin-left: -29px;
+  width: 42px;
+  margin-left: -21px;
   filter: drop-shadow(6px 10px 6px rgba(30, 29, 34, 0.22));
   transform: rotate(18deg);
 }
