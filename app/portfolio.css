@@ -39,8 +39,8 @@ html.reveal-ready .reveal:not(.reveal--visible) { opacity: 0; transform: transla
 
 .hero-profile {
   min-height: 94svh;
-  grid-template-columns: minmax(0, 1.24fr) minmax(260px, .72fr);
-  gap: clamp(32px, 5vw, 76px);
+  grid-template-columns: minmax(0, 1.1fr) minmax(330px, .9fr);
+  gap: clamp(24px, 4vw, 60px);
   padding-top: 145px;
   padding-bottom: 90px;
 }
@@ -57,7 +57,7 @@ html.reveal-ready .reveal:not(.reveal--visible) { opacity: 0; transform: transla
 .hero-profile__socials a { display: inline-flex; align-items: center; gap: 5px; color: var(--burgundy-dark); font-weight: 750; }
 .hero-profile__socials a:hover { color: #a64865; }
 .hero-profile__visual { display: grid; justify-items: end; align-content: center; min-height: 0; animation: none; }
-.hero-profile__visual > .image-placeholder { width: min(100%, 365px); min-height: 0; height: auto; aspect-ratio: 4/5; border-radius: 12px; box-shadow: 22px 22px 0 rgba(117, 22, 46, .10); }
+.hero-profile__visual > .image-placeholder { width: min(100%, 470px); min-height: 0; height: auto; aspect-ratio: 4/5; border-radius: 12px; box-shadow: 22px 22px 0 rgba(117, 22, 46, .10); }
 .hero-profile__visual .visual-image__img { object-position: center 30%; }
 .hero-profile__portrait-caption { margin-top: 22px; color: var(--burgundy); font-size: .75rem; font-weight: 850; letter-spacing: .15em; text-transform: uppercase; }
 
@@ -65,9 +65,10 @@ html.reveal-ready .reveal:not(.reveal--visible) { opacity: 0; transform: transla
 .about-profile__story { display: grid; gap: 20px; max-width: 720px; }
 .about-profile__story p { color: #463b3b; font-size: clamp(1.04rem, 1.4vw, 1.19rem); line-height: 1.78; }
 .about-profile__story p:first-child { color: var(--burgundy-dark); font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 700; line-height: 1.55; }
-.about-profile__note { min-height: 265px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(117, 22, 46, .16); border-radius: 8px; padding: 26px; background: #f6ece7; }
-.about-profile__asterisk { color: var(--burgundy); font-size: 2.4rem; line-height: 1; }
-.about-profile__note p { color: var(--burgundy-dark); font-family: var(--serif); font-size: 1.5rem; line-height: 1.3; }
+.about-profile__note { min-height: 0; overflow: hidden; border: 1px solid rgba(117, 22, 46, .16); border-radius: 8px; background: #f6ece7; }
+.about-profile__photo { position: relative; aspect-ratio: 4/3; }
+.about-profile__photo img { object-fit: cover; object-position: center 30%; }
+.about-profile__note p { padding: 24px; color: var(--burgundy-dark); font-family: var(--serif); font-size: 1.4rem; line-height: 1.3; }
 
 .experience-profile { border-top: 1px solid var(--portfolio-line); }
 .experience-profile__timeline { border-top: 1px solid var(--portfolio-line); }
@@ -83,14 +84,22 @@ html.reveal-ready .reveal:not(.reveal--visible) { opacity: 0; transform: transla
 .experience-profile__body li::marker { color: var(--burgundy); }
 
 .achievements-profile { border-top: 1px solid var(--portfolio-line); }
-.achievements-profile__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.achievements-profile__card { min-height: 300px; display: flex; flex-direction: column; border: 1px solid var(--portfolio-line); border-radius: 8px; padding: 25px; background: rgba(252, 250, 246, .84); transition: transform .2s, box-shadow .2s; }
+.achievements-profile__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.achievements-profile__card { min-height: 0; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--portfolio-line); border-radius: 8px; padding: 25px; background: rgba(252, 250, 246, .84); transition: transform .2s, box-shadow .2s; }
 .achievements-profile__card:hover { transform: translateY(-4px); box-shadow: 0 18px 38px rgba(58, 0, 12, .09); }
+.achievements-profile__card:last-child { grid-column: 1 / -1; min-height: 190px; }
+.achievements-profile__gallery { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, .75fr); gap: 6px; height: 230px; margin: -25px -25px 24px; overflow: hidden; }
+.achievements-profile__gallery a { position: relative; display: block; min-width: 0; overflow: hidden; }
+.achievements-profile__gallery img { object-fit: cover; transition: transform .25s ease; }
+.achievements-profile__card:first-child .achievements-profile__gallery a:first-child img { object-position: right center; }
+.achievements-profile__gallery a:hover img { transform: scale(1.04); }
+.achievements-profile__gallery a:nth-child(2) img { object-position: center top; }
 .achievements-profile__top { display: flex; justify-content: space-between; gap: 12px; color: var(--burgundy); font-size: .77rem; font-weight: 850; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
 .achievements-profile__top time { white-space: nowrap; }
-.achievements-profile__card h3 { margin-top: 42px; font-size: clamp(1.65rem, 2.3vw, 2.25rem); line-height: 1.1; }
+.achievements-profile__card h3 { margin-top: 26px; font-size: clamp(1.65rem, 2.3vw, 2.25rem); line-height: 1.1; }
 .achievements-profile__card > p { margin-top: 14px; color: #514646; font-size: .96rem; line-height: 1.65; }
-.achievements-profile__evidence { width: fit-content; margin-top: auto; padding-top: 18px; color: var(--burgundy); font-size: .86rem; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.achievements-profile__links { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: auto; padding-top: 22px; }
+.achievements-profile__evidence { width: fit-content; color: var(--burgundy); font-size: .86rem; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 
 .education-profile { border-top: 1px solid var(--portfolio-line); }
 .education-profile__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr); gap: 32px; }
@@ -156,9 +165,9 @@ html.reveal-ready .reveal:not(.reveal--visible) { opacity: 0; transform: transla
 @media (max-width: 800px) {
   .hero-profile { grid-template-columns: 1fr; min-height: auto; gap: 42px; padding-top: 130px; }
   .hero-profile__visual { justify-items: start; }
-  .hero-profile__visual > .image-placeholder { width: min(65vw, 330px); }
+  .hero-profile__visual > .image-placeholder { width: min(72vw, 420px); }
   .about-profile__grid, .education-profile__grid { grid-template-columns: 1fr; }
-  .about-profile__note { min-height: 180px; }
+  .about-profile__note { max-width: 420px; }
   .achievements-profile__grid, .skill-profile__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .interests-profile__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .experience-profile__item { grid-template-columns: 20px minmax(0, 1fr); gap: 18px; }
@@ -182,9 +191,10 @@ html.reveal-ready .reveal:not(.reveal--visible) { opacity: 0; transform: transla
   .hero-profile__actions .button { width: 100%; text-align: center; }
   .hero-profile__actions .button:first-child { grid-column: 1 / -1; }
   .hero-profile__meta { align-items: flex-start; }
-  .hero-profile__visual > .image-placeholder { width: min(70vw, 280px); }
+  .hero-profile__visual > .image-placeholder { width: min(82vw, 360px); }
   .achievements-profile__grid, .skill-profile__grid, .interests-profile__grid, .beyond-profile__questions { grid-template-columns: 1fr; }
   .achievements-profile__card { min-height: 240px; }
+  .achievements-profile__gallery { height: 205px; }
   .achievements-profile__card h3 { margin-top: 26px; }
   .experience-profile__body ul { grid-template-columns: 1fr; }
   .skill-profile__card { min-height: auto; }

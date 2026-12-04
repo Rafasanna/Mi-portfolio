@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionIntro } from "@/components/SectionIntro";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
 
@@ -12,7 +13,9 @@ export function AboutSection({ locale }: { locale: Locale }) {
           {content.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </div>
         <aside className="about-profile__note reveal">
-          <span aria-hidden="true" className="about-profile__asterisk">✳</span>
+          <div className="about-profile__photo">
+            <Image alt={content.photoAlt} fill sizes="(max-width: 800px) 90vw, 30vw" src="/images/rafaela-at-event.jpeg" />
+          </div>
           <p>{content.note}</p>
         </aside>
       </div>
@@ -55,10 +58,24 @@ export function AchievementsSection({ locale }: { locale: Locale }) {
       <div className="achievements-profile__grid">
         {content.cards.map((card) => (
           <article className="achievements-profile__card reveal" key={card.event}>
+            {card.gallery.length > 0 ? (
+              <div className="achievements-profile__gallery">
+                {card.gallery.map((photo) => (
+                  <a href={photo.src} key={photo.src} rel="noopener noreferrer" target="_blank">
+                    <Image alt={photo.alt} fill sizes="(max-width: 600px) 75vw, (max-width: 1000px) 40vw, 27vw" src={photo.src} />
+                  </a>
+                ))}
+              </div>
+            ) : null}
             <div className="achievements-profile__top"><span>{card.event}</span><time>{card.year}</time></div>
             <h3>{card.recognition}</h3>
             <p>{card.description}</p>
-            {"evidenceUrl" in card && <a className="achievements-profile__evidence" href={card.evidenceUrl} target="_blank" rel="noopener noreferrer">{content.evidenceLabel}</a>}
+            {("evidenceUrl" in card || "certificateUrl" in card) ? (
+              <div className="achievements-profile__links">
+                {"evidenceUrl" in card && typeof card.evidenceUrl === "string" && <a className="achievements-profile__evidence" href={card.evidenceUrl} target="_blank" rel="noopener noreferrer">{content.evidenceLabel}</a>}
+                {"certificateUrl" in card && typeof card.certificateUrl === "string" && <a className="achievements-profile__evidence" href={card.certificateUrl} target="_blank" rel="noopener noreferrer">{content.certificateLabel}</a>}
+              </div>
+            ) : null}
           </article>
         ))}
       </div>

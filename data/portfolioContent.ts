@@ -32,7 +32,8 @@ export const portfolioContent = {
         "My experience combines academic training, software built for real clients, entrepreneurial work, and collaborative innovation challenges. I enjoy understanding complex problems and turning ideas into useful products.",
         "I learn independently, work well with people from different disciplines, and explore how software, data, and artificial intelligence can support better decisions. I want to contribute to ambitious teams and grow within the global technology ecosystem."
       ],
-      note: "Curious by nature. Practical in execution. Always interested in what a product makes possible."
+      note: "Curious by nature. Practical in execution. Always interested in what a product makes possible.",
+      photoAlt: "Rafaela Sanna at a collaborative innovation event"
     },
     experience: {
       eyebrow: "PROFESSIONAL EXPERIENCE",
@@ -59,25 +60,36 @@ export const portfolioContent = {
       title: "Learning through ambitious challenges.",
       intro: "Collaborative work, technical initiative, and formal education have all shaped how I build.",
       evidenceLabel: "Read coverage",
+      certificateLabel: "View certificate",
       cards: [
         {
           event: "Latin American Innovation Rally",
           year: "2026",
           recognition: "1st locally · 8th in Argentina",
           description: "ENJAMBRE: a technology initiative combining drones, artificial intelligence, and emergency response coordination.",
-          evidenceUrl: "https://infouniversidades.edu.ar/noticia.php?id=6163&titulo=estudiantes_de_la_uner_se_destacaron_en_el_rally_latinoamericano_de_innovacion"
+          evidenceUrl: "https://infouniversidades.edu.ar/noticia.php?id=6163&titulo=estudiantes_de_la_uner_se_destacaron_en_el_rally_latinoamericano_de_innovacion",
+          certificateUrl: "/images/achievements/rally-certificate.jpeg",
+          gallery: [
+            { src: "/images/achievements/enjambre-team.jpeg", alt: "Rafaela with the ENJAMBRE team at the innovation rally" },
+            { src: "/images/achievements/rally-workshop.jpeg", alt: "The team working together during the rally" }
+          ]
         },
         {
           event: "CiudadanIA Innovation Challenge",
           year: "2026",
           recognition: "3rd place",
-          description: "STUGO: a digital platform designed to improve the university student experience and access to city services."
+          description: "STUGO: a digital platform designed to improve the university student experience and access to city services.",
+          gallery: [
+            { src: "/images/achievements/stugo-team.jpeg", alt: "Rafaela and the STUGO team at CiudadanIA" },
+            { src: "/images/achievements/stugo-app.jpeg", alt: "Home screen of the STUGO mobile app" }
+          ]
         },
         {
           event: "Systems Analyst",
           year: "2026",
           recognition: "Qualification completed",
-          description: "Completed the Systems Analyst qualification at Universidad Autónoma de Entre Ríos."
+          description: "Completed the Systems Analyst qualification at Universidad Autónoma de Entre Ríos.",
+          gallery: []
         }
       ]
     },
@@ -86,7 +98,7 @@ export const portfolioContent = {
       title: "A foundation in systems, not only code.",
       university: "Universidad Autónoma de Entre Ríos · UADER",
       degree: "Bachelor's Degree in Information Systems",
-      degreeStatus: "In progress · Expected graduation: 2028",
+      degreeStatus: "In progress · Expected graduation: December 2027",
       qualification: "Systems Analyst",
       qualificationStatus: "Completed in 2026",
       description: "My education spans software engineering and the analysis, design, and management of information systems. It connects technical depth with organizational context and decision-making.",
@@ -184,7 +196,8 @@ export const portfolioContent = {
         "Mi experiencia combina formación académica, software desarrollado para clientes reales, trabajo emprendedor y desafíos de innovación en equipo. Disfruto comprender problemas complejos y convertir ideas en productos útiles.",
         "Aprendo de manera autónoma, trabajo con personas de distintas disciplinas y exploro cómo el software, los datos y la inteligencia artificial pueden mejorar las decisiones. Quiero aportar a equipos ambiciosos y crecer dentro del ecosistema tecnológico internacional."
       ],
-      note: "Curiosa por naturaleza. Práctica al construir. Atenta a lo que un producto puede hacer posible."
+      note: "Curiosa por naturaleza. Práctica al construir. Atenta a lo que un producto puede hacer posible.",
+      photoAlt: "Rafaela Sanna en una jornada de innovación colaborativa"
     },
     experience: {
       eyebrow: "EXPERIENCIA PROFESIONAL",
@@ -211,25 +224,36 @@ export const portfolioContent = {
       title: "Aprender a través de desafíos ambiciosos.",
       intro: "El trabajo colaborativo, la iniciativa técnica y la formación académica forman parte de mi manera de construir.",
       evidenceLabel: "Leer publicación",
+      certificateLabel: "Ver certificado",
       cards: [
         {
           event: "Rally Latinoamericano de Innovación",
           year: "2026",
           recognition: "1.º en la sede local · 8.º en Argentina",
           description: "ENJAMBRE: iniciativa tecnológica que combina drones, inteligencia artificial y coordinación de respuestas ante emergencias.",
-          evidenceUrl: "https://infouniversidades.edu.ar/noticia.php?id=6163&titulo=estudiantes_de_la_uner_se_destacaron_en_el_rally_latinoamericano_de_innovacion"
+          evidenceUrl: "https://infouniversidades.edu.ar/noticia.php?id=6163&titulo=estudiantes_de_la_uner_se_destacaron_en_el_rally_latinoamericano_de_innovacion",
+          certificateUrl: "/images/achievements/rally-certificate.jpeg",
+          gallery: [
+            { src: "/images/achievements/enjambre-team.jpeg", alt: "Rafaela con el equipo ENJAMBRE en el Rally de Innovación" },
+            { src: "/images/achievements/rally-workshop.jpeg", alt: "El equipo trabajando durante el Rally" }
+          ]
         },
         {
           event: "Desafío de Innovación CiudadanIA",
           year: "2026",
           recognition: "3.er puesto",
-          description: "STUGO: plataforma digital pensada para mejorar la experiencia universitaria y el acceso a servicios de la ciudad."
+          description: "STUGO: plataforma digital pensada para mejorar la experiencia universitaria y el acceso a servicios de la ciudad.",
+          gallery: [
+            { src: "/images/achievements/stugo-team.jpeg", alt: "Rafaela con el equipo STUGO en CiudadanIA" },
+            { src: "/images/achievements/stugo-app.jpeg", alt: "Pantalla de inicio de la aplicación STUGO" }
+          ]
         },
         {
           event: "Analista de Sistemas",
           year: "2026",
           recognition: "Título completado",
-          description: "Completé la titulación de Analista de Sistemas en la Universidad Autónoma de Entre Ríos."
+          description: "Completé la titulación de Analista de Sistemas en la Universidad Autónoma de Entre Ríos.",
+          gallery: []
         }
       ]
     },
@@ -238,7 +262,7 @@ export const portfolioContent = {
       title: "Una base en sistemas, más allá del código.",
       university: "Universidad Autónoma de Entre Ríos · UADER",
       degree: "Licenciatura en Sistemas de Información",
-      degreeStatus: "En curso · Graduación estimada: 2028",
+      degreeStatus: "En curso · Graduación estimada: diciembre de 2027",
       qualification: "Analista de Sistemas",
       qualificationStatus: "Completado en 2026",
       description: "Mi formación abarca ingeniería de software y también análisis, diseño y gestión de sistemas de información. Conecta profundidad técnica con contexto organizacional y toma de decisiones.",
