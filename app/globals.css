@@ -842,16 +842,50 @@ main {
 
 /* ---------- Experience ---------- */
 
+.experience-profile__panel {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(40px, 6vw, 84px);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(150deg, #26252b, var(--ink) 55%, #141317);
+  color: #d6d5da;
+}
+
+.experience-profile__panel::after {
+  position: absolute;
+  bottom: -35%;
+  left: -12%;
+  width: 55%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 174, 185, 0.22), transparent 65%);
+  content: "";
+  pointer-events: none;
+}
+
+.experience-profile__panel .eyebrow {
+  color: var(--blush-300);
+}
+
+.experience-profile__panel .section-intro .eyebrow::before {
+  color: var(--silver);
+}
+
+.experience-profile__panel h2 {
+  color: var(--on-ink);
+}
+
 .experience-profile__timeline {
-  border-top: 1px solid var(--line-strong);
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .experience-profile__item {
   display: grid;
   grid-template-columns: minmax(180px, 0.42fr) minmax(0, 1fr);
   gap: 24px 56px;
-  padding: 44px 0;
-  border-bottom: 1px solid var(--line-strong);
+  padding: 40px 0 8px;
 }
 
 .experience-profile__rail {
@@ -859,7 +893,7 @@ main {
 }
 
 .experience-profile__meta p {
-  color: var(--ink);
+  color: var(--on-ink);
   font-family: var(--serif);
   font-size: 2.1rem;
   line-height: 1.05;
@@ -870,8 +904,8 @@ main {
   margin-top: 14px;
   padding: 6px 11px;
   border-radius: 999px;
-  background: var(--blush-100);
-  color: var(--rose-text);
+  background: rgba(217, 174, 185, 0.16);
+  color: var(--blush-200);
   font-family: var(--mono);
   font-size: 0.66rem;
   font-weight: 500;
@@ -880,6 +914,7 @@ main {
 }
 
 .experience-profile__body h3 {
+  color: var(--on-ink);
   font-size: 1.2rem;
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -888,7 +923,7 @@ main {
 .experience-profile__body > p {
   max-width: 58ch;
   margin-top: 10px;
-  color: var(--muted);
+  color: #b9b8be;
   line-height: 1.7;
 }
 
@@ -903,10 +938,10 @@ main {
 
 .experience-profile__tags li {
   padding: 7px 13px;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink-2);
+  background: rgba(255, 255, 255, 0.04);
+  color: #d6d5da;
   font-size: 0.84rem;
 }
 
@@ -1206,41 +1241,65 @@ main {
 }
 
 .achievements-profile__gallery {
-  display: flex;
+  position: relative;
+  overflow: hidden;
   aspect-ratio: 4 / 3;
-  gap: 8px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
   border-radius: var(--radius);
-}
-
-.achievements-profile__gallery::-webkit-scrollbar {
-  display: none;
+  background: var(--blush-50);
 }
 
 .achievements-profile__gallery a {
-  position: relative;
-  flex: 0 0 84%;
-  overflow: hidden;
-  height: 100%;
-  border-radius: var(--radius);
-  background: var(--blush-50);
-  scroll-snap-align: start;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 700ms ease;
 }
 
-.achievements-profile__gallery a:only-child {
-  flex-basis: 100%;
+.achievements-profile__gallery a.is-active {
+  z-index: 1;
+  opacity: 1;
 }
 
 .achievements-profile__gallery img {
   object-fit: cover;
   object-position: 50% 35%;
-  transition: transform 600ms var(--ease);
+  transition: transform 900ms var(--ease);
 }
 
-.achievements-profile__gallery a:hover img {
+.achievements-profile__gallery a.is-active:hover img {
   transform: scale(1.04);
+}
+
+.achievements-profile__dots {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  border-radius: 999px;
+  background: rgba(250, 250, 251, 0.85);
+  box-shadow: 0 6px 16px rgba(30, 29, 34, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.achievements-profile__dots button {
+  width: 6px;
+  height: 6px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--silver);
+  cursor: pointer;
+  transition: width 300ms var(--ease), background 200ms ease;
+}
+
+.achievements-profile__dots button[aria-pressed="true"] {
+  width: 18px;
+  background: var(--ink);
 }
 
 .achievements-profile__top {

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { AchievementGallery } from "@/components/AchievementGallery";
 import { SectionIntro } from "@/components/SectionIntro";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
 
@@ -28,6 +29,7 @@ export function ExperienceSection({ locale }: { locale: Locale }) {
 
   return (
     <section className="experience-profile section-shell" id="experience">
+      <div className="experience-profile__panel">
       <SectionIntro eyebrow={content.eyebrow} title={content.title} />
       <div className="experience-profile__timeline">
         {content.roles.map((role) => (
@@ -45,6 +47,7 @@ export function ExperienceSection({ locale }: { locale: Locale }) {
           </article>
         ))}
       </div>
+      </div>
     </section>
   );
 }
@@ -59,13 +62,7 @@ export function AchievementsSection({ locale }: { locale: Locale }) {
         {content.cards.map((card) => (
           <article className="achievements-profile__card reveal" key={card.event}>
             {card.gallery.length > 0 ? (
-              <div className="achievements-profile__gallery">
-                {card.gallery.map((photo) => (
-                  <a href={photo.src} key={photo.src} rel="noopener noreferrer" target="_blank">
-                    <Image alt={photo.alt} fill sizes="(max-width: 600px) 75vw, (max-width: 1000px) 40vw, 27vw" src={photo.src} />
-                  </a>
-                ))}
-              </div>
+              <AchievementGallery label={locale === "en" ? "Photos" : "Fotos"} photos={card.gallery} />
             ) : null}
             <div className="achievements-profile__top"><span>{card.event}</span><time>{card.year}</time></div>
             <h3>{card.recognition}</h3>
