@@ -2404,6 +2404,10 @@ html.reveal-ready .reveal:not(.reveal--visible) {
     justify-content: center;
   }
 
+  .education-profile__tags span:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   /* Mobile: compact cards (photo, title, Lufinha tag). The rest shows with "Ver más". */
   .project-card:not(:has(.project-details-wrap--open)) .project-card__meta,
   .project-card:not(:has(.project-details-wrap--open)) .project-card__desc {
