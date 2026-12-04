@@ -89,6 +89,15 @@ export const portfolioContent = {
             { src: "/images/achievements/stugo-team.jpeg", alt: "Rafaela and the STUGO team at CiudadanIA" },
             { src: "/images/achievements/stugo-app.jpeg", alt: "Home screen of the STUGO mobile app" }
           ]
+        },
+        {
+          event: "Systems Analyst",
+          year: "2026",
+          recognition: "Qualification completed",
+          description: "Completed the Systems Analyst qualification at Universidad Autónoma de Entre Ríos.",
+          gallery: [
+            { src: "/images/achievements/analista-graduacion.jpeg", alt: "Rafaela holding her Systems Analyst diploma at the 2026 graduation ceremony" }
+          ]
         }
       ]
     },
@@ -251,6 +260,15 @@ export const portfolioContent = {
           gallery: [
             { src: "/images/achievements/stugo-team.jpeg", alt: "Rafaela con el equipo STUGO en CiudadanIA" },
             { src: "/images/achievements/stugo-app.jpeg", alt: "Pantalla de inicio de la aplicación STUGO" }
+          ]
+        },
+        {
+          event: "Analista de Sistemas",
+          year: "2026",
+          recognition: "Título completado",
+          description: "Completé la titulación de Analista de Sistemas en la Universidad Autónoma de Entre Ríos.",
+          gallery: [
+            { src: "/images/achievements/analista-graduacion.jpeg", alt: "Rafaela con su diploma de Analista de Sistemas en el acto de colación 2026" }
           ]
         }
       ]

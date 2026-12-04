@@ -1191,12 +1191,14 @@ main {
 
 .achievements-profile__grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
   gap: 22px;
 }
 
 .achievements-profile__card {
+  display: flex;
+  flex-direction: column;
   padding: 10px 10px 24px;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
@@ -1205,6 +1207,7 @@ main {
 
 .achievements-profile__gallery {
   display: flex;
+  aspect-ratio: 4 / 3;
   gap: 8px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -1220,7 +1223,7 @@ main {
   position: relative;
   flex: 0 0 84%;
   overflow: hidden;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   border-radius: var(--radius);
   background: var(--blush-50);
   scroll-snap-align: start;
@@ -1232,6 +1235,7 @@ main {
 
 .achievements-profile__gallery img {
   object-fit: cover;
+  object-position: 50% 35%;
   transition: transform 600ms var(--ease);
 }
 
@@ -1277,6 +1281,7 @@ main {
 }
 
 .achievements-profile__links {
+  margin-top: auto;
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
@@ -1799,10 +1804,6 @@ html.reveal-ready .reveal:not(.reveal--visible) {
     padding: 9px 10px;
   }
 
-  .achievements-profile__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .hero__card {
     left: -2%;
   }
@@ -1890,6 +1891,11 @@ html.reveal-ready .reveal:not(.reveal--visible) {
 
   .projects__list {
     grid-template-columns: 1fr;
+  }
+
+  .achievements-profile__grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
   }
 
   .interests-profile__grid {
