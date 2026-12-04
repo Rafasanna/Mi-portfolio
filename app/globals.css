@@ -988,21 +988,34 @@ main {
 }
 
 .experience-profile__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 22px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 36px;
+  margin: 28px 0 0;
   padding: 0;
   list-style: none;
+  counter-reset: highlight;
 }
 
 .experience-profile__tags li {
-  padding: 7px 13px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
+  position: relative;
+  padding: 14px 0 14px 36px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   color: #d6d5da;
-  font-size: 0.84rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  counter-increment: highlight;
+}
+
+.experience-profile__tags li::before {
+  position: absolute;
+  top: 16px;
+  left: 0;
+  color: var(--blush-300);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  content: counter(highlight, decimal-leading-zero);
 }
 
 /* ---------- Projects ---------- */
@@ -2339,6 +2352,56 @@ html.reveal-ready .reveal:not(.reveal--visible) {
 
   .project-card__content {
     padding: 16px 10px 8px;
+  }
+
+  .experience-profile__panel {
+    padding: 34px 22px 26px;
+    border-radius: 28px;
+  }
+
+  .experience-profile__item {
+    gap: 14px;
+    padding-top: 28px;
+  }
+
+  .experience-profile__meta p {
+    font-size: 1.8rem;
+  }
+
+  .experience-profile__body > p {
+    font-size: 0.95rem;
+  }
+
+  .experience-profile__tags {
+    grid-template-columns: 1fr;
+    margin-top: 18px;
+  }
+
+  .experience-profile__tags li {
+    padding: 10px 0 10px 30px;
+    font-size: 0.86rem;
+  }
+
+  .experience-profile__tags li::before {
+    top: 12px;
+  }
+
+  .education-profile__tags {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .education-profile__tags span {
+    min-height: 40px;
+    padding: 7px 10px;
+    border-radius: 12px;
+    font-size: 0.74rem;
+    line-height: 1.25;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   /* Mobile: compact cards (photo, title, Lufinha tag). The rest shows with "Ver más". */

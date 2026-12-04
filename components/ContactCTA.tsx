@@ -1,7 +1,6 @@
-import { ResumeAction } from "@/components/ResumeAction";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
 
-export function ContactCTA({ locale, resumeAvailable }: { locale: Locale; resumeAvailable: boolean }) {
+export function ContactCTA({ locale }: { locale: Locale; resumeAvailable?: boolean }) {
   const content = portfolioContent[locale].contact;
 
   return (
@@ -13,7 +12,6 @@ export function ContactCTA({ locale, resumeAvailable }: { locale: Locale; resume
         <div className="contact-profile__actions">
           <a className="button button--light" href="mailto:rafaelasanna1511@gmail.com">{content.email}</a>
           <a className="button button--social" href="https://www.linkedin.com/in/rafaela-sanna-23a329371/" target="_blank" rel="noopener noreferrer">{content.linkedin}</a>
-          <ResumeAction available={resumeAvailable} className="button button--social" label={content.resume} locale={locale} />
         </div>
       </div>
     </section>
