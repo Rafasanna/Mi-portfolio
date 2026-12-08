@@ -59,11 +59,11 @@ export const projectTranslations: Record<string, {
     problem: "Bring products, photos, business information, and orders together in one place.",
     solution: "I developed the responsive frontend, cart, WhatsApp integration, manageable product structure, and connections to lightweight administration tools."
   },
-  "Katena": {
-    type: "Business website & class booking",
-    description: "A website for a professional movement and strength studio, presenting its approach, activities, and the practitioner behind it.",
-    problem: "Organize the studio's information, communicate its approach, and make inquiries and class booking easier.",
-    solution: "I built a responsive site with institutional content, activities, K-Stretch, FAQs, WhatsApp contact, location details, and access to the Crossfy booking platform."
+  "Popularidad de Noticias": {
+    type: "Data analysis + Machine Learning",
+    description: "Final project for Advanced Databases: we analyzed 39,644 real news articles with Python to see whether we could predict which ones would be shared the most, and shared it as a LinkedIn carousel.",
+    problem: "Define what makes an article popular, choose a metric that isn't misleading with imbalanced classes, and check whether a model actually beats a trivial rule.",
+    solution: "We audited the dataset, compared 14 models (logistic regression, decision tree, and Random Forest) across four experiments with a time-based split, and analyzed their errors. The best model narrowly beat the trivial rule, and we documented its limits."
   },
   "Azul Sanna": {
     type: "Professional website",

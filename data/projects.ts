@@ -14,6 +14,7 @@ export type Project = {
     name: string;
     url: string;
   };
+  teamProject?: boolean;
 };
 
 export const projects: Project[] = [
@@ -248,28 +249,20 @@ export const projects: Project[] = [
     liveUrl: "https://flordepostre.com.ar/"
   },
   {
-    title: "Katena",
-    type: "Sitio institucional + reservas",
+    title: "Popularidad de Noticias",
+    type: "Análisis de datos + Machine Learning",
     description:
-      "Sitio institucional para Katena, un espacio profesional de entrenamiento postural y fuerza, pensado para presentar su propuesta, sus actividades y el trabajo del profesional a cargo.",
+      "Trabajo final de Bases de Datos Avanzadas: analizamos 39.644 noticias reales con Python para ver si se puede anticipar cuáles se van a compartir más, y lo contamos en un carrusel de LinkedIn.",
     problem:
-      "Organizar la información del espacio, comunicar su enfoque de forma clara y facilitar tanto las consultas como el acceso a la reserva de clases.",
+      "Definir qué es una noticia popular, elegir una métrica que no engañe con clases desbalanceadas y comprobar si un modelo realmente le gana a una regla trivial.",
     solution:
-      "Diseño y desarrollo de una web responsive con presentación institucional, actividades, K-Stretch, preguntas frecuentes, contacto por WhatsApp, ubicación y acceso al sistema externo de reservas Crossfy.",
-    technologies: [
-      "Next.js",
-      "React",
-      "JavaScript",
-      "CSS",
-      "Crossfy",
-      "WhatsApp",
-      "Vercel",
-      "Diseño responsive"
-    ],
-    image: "/images/projects/katena.png",
-    accent: "#3f86b3",
-    accentSoft: "rgba(63, 134, 179, 0.16)",
-    liveUrl: "https://www.katena.com.ar/"
+      "Auditamos el dataset, comparamos 14 modelos (regresión logística, árbol y Random Forest) en cuatro experimentos con división temporal y analizamos sus errores. El mejor modelo superó por poco a la regla trivial, y documentamos sus límites.",
+    technologies: ["Python", "pandas", "scikit-learn", "matplotlib", "Google Colab", "Machine Learning"],
+    image: "/images/projects/popularidad-noticias.jpg",
+    accent: "#d4472b",
+    accentSoft: "rgba(212, 71, 43, 0.14)",
+    caseUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7531394367610052608/",
+    teamProject: true
   },
   {
     title: "Azul Sanna",

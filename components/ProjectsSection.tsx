@@ -20,7 +20,10 @@ export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
         {projects.map((project, index) => {
           const translated = locale === "en" ? projectTranslations[project.title] : undefined;
           const projectUrl = project.liveUrl ?? project.caseUrl;
-          const projectLinkLabel = locale === "en" ? (project.liveUrl ? "View site" : "View case study") : (project.liveUrl ? "Ver sitio" : "Ver caso");
+          const onLinkedIn = !project.liveUrl && Boolean(project.caseUrl?.includes("linkedin.com"));
+          const projectLinkLabel = onLinkedIn
+            ? (locale === "en" ? "View on LinkedIn" : "Ver en LinkedIn")
+            : locale === "en" ? (project.liveUrl ? "View site" : "View case study") : (project.liveUrl ? "Ver sitio" : "Ver caso");
           const projectImage = (
             <VisualImage
               alt={project.title === "Azul Sanna" && locale === "es" ? "Sitio web Azul Sanna" : project.title}
@@ -90,7 +93,7 @@ export function ProjectsSection({ locale = "es" }: { locale?: Locale }) {
                 <ProjectDetailsToggle
                   description={translated?.description ?? project.description}
                   type={translated?.type ?? project.type}
-                  isCollaborative={Boolean(project.collaboration)}
+                  isCollaborative={Boolean(project.collaboration || project.teamProject)}
                   locale={locale}
                   problem={translated?.problem ?? project.problem}
                   solution={translated?.solution ?? project.solution}
