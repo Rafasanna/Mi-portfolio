@@ -1,12 +1,14 @@
 "use client";
 
-import { ChevronDown, ChevronUp } from "lucide-react";
-import { useState } from "react";
+import { ChevronDown } from "lucide-react";
+import { useId, useState } from "react";
 import type { Locale } from "@/data/portfolioContent";
 
 type ProjectDetailsToggleProps = {
   problem: string;
   solution: string;
+  role?: string;
+  architecture?: string;
   technologies?: string[];
   isCollaborative?: boolean;
   locale?: Locale;
@@ -17,6 +19,8 @@ type ProjectDetailsToggleProps = {
 export function ProjectDetailsToggle({
   problem,
   solution,
+  role,
+  architecture,
   technologies = [],
   isCollaborative = false,
   locale = "es",
@@ -24,49 +28,60 @@ export function ProjectDetailsToggle({
   description
 }: ProjectDetailsToggleProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const panelId = useId();
+  const en = locale === "en";
 
   return (
     <div className={`project-details-wrap ${isOpen ? "project-details-wrap--open" : ""}`}>
       <button
-        className="project-details-toggle"
-        type="button"
+        aria-controls={panelId}
         aria-expanded={isOpen}
+        className="project-details-toggle"
         onClick={() => setIsOpen((value) => !value)}
+        type="button"
       >
-        {isOpen ? (locale === "en" ? "See less" : "Ver menos") : (locale === "en" ? "See more" : "Ver más")}
-        {isOpen ? (
-          <ChevronUp aria-hidden="true" size={16} strokeWidth={1.9} />
-        ) : (
-          <ChevronDown aria-hidden="true" size={16} strokeWidth={1.9} />
-        )}
+        {isOpen ? (en ? "See less" : "Ver menos") : (en ? "See more" : "Ver más")}
+        <ChevronDown aria-hidden="true" className="project-details-toggle__icon" size={16} strokeWidth={1.9} />
       </button>
 
-      <div className="project-details" aria-hidden={!isOpen}>
+      <div aria-hidden={!isOpen} className="project-details" id={panelId}>
         <div className="project-details__inner">
-        {description ? (
-          <div className="project-details__lead">
-            {type ? <span>{type}</span> : null}
-            <p>{description}</p>
-          </div>
-        ) : null}
-        <div>
-          <span>{locale === "en" ? "Challenge" : "Problema"}</span>
-          <p>{problem}</p>
-        </div>
-        <div>
-          <span>{locale === "en" ? (isCollaborative ? "What we built" : "What I built") : (isCollaborative ? "Qué hicimos" : "Qué hice")}</span>
-          <p>{solution}</p>
-        </div>
-        {technologies && technologies.length > 0 && (
-          <div>
-            <span>{locale === "en" ? "Technology" : "Tecnologías"}</span>
-            <div className="tags">
-              {technologies.map((tech) => (
-                <span key={tech}>{tech}</span>
-              ))}
+          {description ? (
+            <div className="project-details__lead">
+              {type ? <span>{type}</span> : null}
+              <p>{description}</p>
             </div>
+          ) : null}
+          <div>
+            <span>{en ? "Challenge" : "Problema"}</span>
+            <p>{problem}</p>
           </div>
-        )}
+          {role ? (
+            <div>
+              <span>{en ? "My role" : "Mi rol"}</span>
+              <p>{role}</p>
+            </div>
+          ) : null}
+          <div>
+            <span>{en ? (isCollaborative ? "What we built" : "What I built") : (isCollaborative ? "Qué hicimos" : "Qué hice")}</span>
+            <p>{solution}</p>
+          </div>
+          {architecture ? (
+            <div>
+              <span>{en ? "Architecture" : "Arquitectura"}</span>
+              <p>{architecture}</p>
+            </div>
+          ) : null}
+          {technologies.length > 0 ? (
+            <div>
+              <span>{en ? "Technology" : "Tecnologías"}</span>
+              <div className="tags">
+                {technologies.map((tech) => (
+                  <span key={tech}>{tech}</span>
+                ))}
+              </div>
+            </div>
+          ) : null}
         </div>
       </div>
     </div>

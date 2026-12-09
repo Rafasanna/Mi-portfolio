@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { AchievementGallery } from "@/components/AchievementGallery";
+import { LufinhaLink, WithLufinhaLinks } from "@/components/LufinhaLink";
 import { PushPin } from "@/components/PushPin";
 import { SectionIntro } from "@/components/SectionIntro";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
@@ -12,7 +13,7 @@ export function AboutSection({ locale }: { locale: Locale }) {
       <SectionIntro eyebrow={content.eyebrow} title={content.title} />
       <div className="about-profile__grid">
         <div className="about-profile__story reveal">
-          {content.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          {content.paragraphs.map((paragraph) => <p key={paragraph}><WithLufinhaLinks text={paragraph} /></p>)}
         </div>
         <aside className="about-profile__note reveal">
           <PushPin className="about-profile__pin" />
@@ -38,7 +39,7 @@ export function ExperienceSection({ locale }: { locale: Locale }) {
           <article className="experience-profile__item reveal" id={role.organization === "Lufinha Studio" ? "lufinha-studio" : undefined} key={role.organization}>
             <div className="experience-profile__rail" aria-hidden="true"><span /></div>
             <div className="experience-profile__meta">
-              <p>{role.organization}</p>
+              <p>{role.organization === "Lufinha Studio" ? <LufinhaLink /> : role.organization}</p>
               <span>{role.status}</span>
             </div>
             <div className="experience-profile__body">

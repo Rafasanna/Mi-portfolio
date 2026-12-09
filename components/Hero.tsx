@@ -1,4 +1,5 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Sparkle } from "lucide-react";
+import { LUFINHA_URL } from "@/components/LufinhaLink";
 import { PushPin } from "@/components/PushPin";
 import { VisualImage } from "@/components/VisualImage";
 import { portfolioContent, type Locale } from "@/data/portfolioContent";
@@ -51,7 +52,7 @@ export function Hero({ locale }: { locale: Locale; resumeAvailable?: boolean }) 
         <div className="hero__portrait">
           <VisualImage alt={content.photo} label="Rafaela Sanna" priority quality={90} sizes="(max-width: 768px) 90vw, 480px" src="/images/rafayo.jpg" />
         </div>
-        <a className="hero__badge" href="#lufinha-studio">
+        <a className="hero__badge" href={LUFINHA_URL} rel="noopener noreferrer" target="_blank">
           <span aria-hidden="true" />
           {content.badge}
         </a>
